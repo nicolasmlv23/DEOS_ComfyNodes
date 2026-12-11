@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+_bpy/
+_uv/
+_blender/
+_backup/
+_tmp/

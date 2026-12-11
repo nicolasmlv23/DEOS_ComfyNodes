@@ -1,0 +1,10 @@
+{
+  "race": ["Human Male", "Human Female", "Monkey", "Dog", "Cat", "Wolf", "Tiger", "Bear", "Sloth", "Panda", "Giraffe", "Lion"],
+  "ethnicity": ["Caucasian", "Latin", "Japanese", "African", "Arab", "Chinese", "Kazakh", "Korean", "Egyptian", "Navajo", "Punjabi", "Nordic"],
+  "class": ["Viking", "Pirate", "Samurai", "Cowboy", "Scythian", "Centurion", "Gaucho", "Craftsman", "Monk", "Knight", "Warrior", "Witchdoctor"],
+  "clothing": ["Jumpsuit", "Bluejeans", "Tee Shirt", "Jacket", "Robe", "Kimono", "Kilt", "Shorts", "Tuxedo", "Dress", "Sweater", "Suit"],
+  "features": ["Moustache", "Scar", "Freckles", "Tattoos", "Beard", "Moles", "Wrinkles", "Goatee", "Side Burns", "Horns", "Eye Bags", "Birthmarks"],
+  "hair_color": ["Red Hair", "Black Hair", "Brown Hair", "Blonde Hair", "Auburn Hair", "White Hair", "Gray Hair", "Blue Hair", "Green Hair", "Purple Hair", "Pink Hair", "Rainbow Hair"],
+  "hair_detail": ["Long Hair", "Short Hair", "Mohawk", "Top Knot", "Balding", "Curly Hair", "Bald", "Braids", "Fur", "Dreadlocks", "Bob Cut Hair", "Bowl Cut Hair"],
+  "topper": ["Horned Hat", "Tricorn Hat", "Top Hat", "Bandana", "Baseball Cap", "Knit Hat", "Headband", "Ascot Cap", "Beret", "Cowboy Hat", "Bowler Hat", "Bicorn Hat"]
+}

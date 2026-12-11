@@ -1,0 +1,9 @@
+The image shows {N} versions of the same 3D game character, numbered in big digits: {LIST}. They are front views of a cartoon {SPECIES}.
+
+Compare them carefully, looking at the head first:
+- Which ones have a defect: duplicated or extra ears (for example real ears on the sides AND ear shapes on the hat), extra eyes, a broken hand, hair or straps hanging in front of the body, a missing piece of clothing, a strange or deformed face?
+- Which one is the cutest, cleanest and best rendered?
+
+Answer with ONLY this JSON, nothing else (rank every version, best first):
+{"ranking": [<best number>, <next>, ..., <worst number>], "defects": {"<number>": "<its defect>"}, "notes": "<why the best one is best>"}
+List in "defects" only the versions that really have a defect ({} if none).
