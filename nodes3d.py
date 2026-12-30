@@ -1,6 +1,6 @@
 """DEOS 3D nodes (DEOS_3D workflow): the steps around ComfyUI's own 3D nodes, Hi3D, LODTailor and UltraTex.
 
-  DEOSLoadConcept      output/DEOS/<ID>_front.png + _back.png (made by DEOS_Concept) -> front, back, and both side by side
+  DEOSLoadConcept      output/DEOS/<ID>_front.png + _back.png (made by DEOS_Concept) -> + _left.png (left made by DEOS_Concept) -> front, back, both side by side, left
   DEOSSplitGrid        the 4-view Model Sheet (2 x 2) -> front (top left), left (top right), back (bottom left), right (bottom right)
   DEOSAlignViews       the views cut out (BiRefNet masks) and framed together for Hunyuan3D 2 multi-view: same height in every view,
                        the widest extent spans 1/pad of the frame, each centred, on white
@@ -98,13 +98,13 @@ class DEOSLoadConcept:
     @classmethod
     def INPUT_TYPES(cls):
         return {"required": {"character_id": ("STRING", {"forceInput": True}), "folder": ("STRING", {"default": "DEOS"})},
-                "optional": {"front": ("IMAGE",), "back": ("IMAGE",)}}
-    RETURN_TYPES = ("IMAGE", "IMAGE", "IMAGE")
-    RETURN_NAMES = ("front", "back", "front_back")
+                "optional": {"front": ("IMAGE",), "back": ("IMAGE",), "left": ("IMAGE",)}}
+    RETURN_TYPES = ("IMAGE", "IMAGE", "IMAGE", "IMAGE")
+    RETURN_NAMES = ("front", "back", "front_back", "left")
     FUNCTION = "run"
     CATEGORY = "DEOS"
 
-    def run(self, character_id, folder, front=None, back=None):
+    def run(self, character_id, folder, front=None, back=None, left=None):
         import torch
         from PIL import Image
 
@@ -116,11 +116,11 @@ class DEOSLoadConcept:
                 raise FileNotFoundError(f"{p.name} not found in output/{folder}: run DEOS_Concept for this ID first")
             a = np.asarray(Image.open(p).convert("RGB")).astype(np.float32) / 255.0
             return torch.from_numpy(a)[None]
-        f, b = load(front, "front"), load(back, "back")
+        f, b, lf = load(front, "front"), load(back, "back"), load(left, "left")
         if b.shape[1:3] != f.shape[1:3]:
             import torch.nn.functional as Fn
             b = Fn.interpolate(b.movedim(-1, 1), size=f.shape[1:3], mode="bilinear", align_corners=False).movedim(1, -1)
-        return (f, b, torch.cat([f, b], dim=2))
+        return (f, b, torch.cat([f, b], dim=2), lf)
 
 
 class DEOSSplitGrid:

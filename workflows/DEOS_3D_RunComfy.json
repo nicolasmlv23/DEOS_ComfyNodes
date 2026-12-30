@@ -1,8 +1,8 @@
 {
  "id": "00000000-0000-4000-8000-000000000000",
  "revision": 0,
- "last_node_id": 112,
- "last_link_id": 187,
+ "last_node_id": 113,
+ "last_link_id": 190,
  "nodes": [
   {
    "id": 1,
@@ -36,7 +36,6 @@
      "type": "STRING",
      "links": [
       1,
-      22,
       91,
       105,
       156,
@@ -101,6 +100,13 @@
      "widget": {
       "name": "folder"
      },
+     "link": 188
+    },
+    {
+     "localized_name": "left",
+     "name": "left",
+     "shape": 7,
+     "type": "IMAGE",
      "link": null
     }
    ],
@@ -115,8 +121,7 @@
       163,
       166,
       169,
-      170,
-      182
+      170
      ]
     },
     {
@@ -125,8 +130,7 @@
      "type": "IMAGE",
      "links": [
       165,
-      168,
-      183
+      168
      ]
     },
     {
@@ -134,9 +138,18 @@
      "name": "front_back",
      "type": "IMAGE",
      "links": []
+    },
+    {
+     "localized_name": "left",
+     "name": "left",
+     "type": "IMAGE",
+     "links": [
+      189,
+      190
+     ]
     }
    ],
-   "title": "Concept: the two uploaded pictures",
+   "title": "Concept: the three uploaded pictures (front, back, left)",
    "properties": {
     "cnr_id": "comfyui-workflow-encrypt",
     "ver": "1.0.0",
@@ -147,134 +160,6 @@
    ],
    "widgets_values_named": {
     "folder": "DEOS"
-   },
-   "color": "#2a4a6b",
-   "bgcolor": "#1f2f40"
-  },
-  {
-   "id": 3,
-   "type": "LoadImage",
-   "pos": [
-    3.552713678800501e-15,
-    375.9999972344546
-   ],
-   "size": [
-    320,
-    360
-   ],
-   "flags": {},
-   "order": 1,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "image",
-     "name": "image",
-     "type": "COMBO",
-     "widget": {
-      "name": "image"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "choose file to upload",
-     "name": "upload",
-     "type": "IMAGEUPLOAD",
-     "widget": {
-      "name": "upload"
-     },
-     "link": null
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "IMAGE",
-     "name": "IMAGE",
-     "type": "IMAGE",
-     "links": [
-      5
-     ]
-    },
-    {
-     "localized_name": "MASK",
-     "name": "MASK",
-     "type": "MASK",
-     "links": []
-    }
-   ],
-   "title": "INPUT · Left view base body (Gen3)",
-   "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.46.0",
-    "Node name for S&R": "LoadImage"
-   },
-   "widgets_values": [
-    "DEOS_leftview_silhouette.png",
-    "image"
-   ],
-   "widgets_values_named": {
-    "image": "DEOS_sheet_4views_gen3.png",
-    "upload": "image"
-   },
-   "color": "#2a4a6b",
-   "bgcolor": "#1f2f40"
-  },
-  {
-   "id": 4,
-   "type": "DEOSText",
-   "pos": [
-    -0.2749532493941669,
-    797.9999787649756
-   ],
-   "size": [
-    420,
-    260
-   ],
-   "flags": {},
-   "order": 2,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "kind",
-     "name": "kind",
-     "type": "COMBO",
-     "widget": {
-      "name": "kind"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "text",
-     "name": "text",
-     "type": "STRING",
-     "widget": {
-      "name": "text"
-     },
-     "link": null
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "text",
-     "name": "text",
-     "type": "STRING",
-     "links": [
-      11
-     ]
-    }
-   ],
-   "title": "INPUT · Left view prompt",
-   "properties": {
-    "cnr_id": "comfyui-workflow-encrypt",
-    "ver": "1.0.0",
-    "Node name for S&R": "DEOSText"
-   },
-   "widgets_values": [
-    "sheet prompt",
-    "Output exactly ONE image showing ONE single character in a strict LEFT side profile, centered, on a plain light grey background. The image contains a single figure only: never a front view, never a back view, never two figures, no grid, no sheet layout.\n\nImage 1 is the FRONT view of the character design. Image 2 is the BACK view of the same character. Use them ONLY as design references. Image 3 is the LEFT SIDE view of a neutral base body: a strict profile facing the left of the image. Draw the character of Images 1 and 2 on the base body of Image 3. Image 3 gives only the pose, proportions, camera angle and framing: keep the same canvas size, the same position and scale, and the head top, shoulders, waist and feet at the same heights. Images 1 and 2 are the sole authority for the design: shapes, colours, materials, clothing, accessories and hair, with the depth of each part inferred from the front and back views. Never add, invent or remove anything.\n\nProfile: only the near side is visible: one eye, one ear, one arm. The arm stays straight out towards the camera, the hand exactly in front of the shoulder, never swung forward or backward, with the same number of fingers and the same material as in the references. Legs and feet exactly as in Image 3, boots and trousers drawn around them.\n\nStyle: the style of Images 1 and 2, plain light grey background, evenly lit, full body, no cast shadows. IMPORTANT: Image 3 is ONLY a flat grey silhouette that gives the pose, proportions and camera angle. Its grey colour and shape details are NOT part of the character. Every part of the character (head, face, fur, hat, clothes, hands, feet, boots) must be fully redesigned from images 1 and 2. No plain, bald, cream or grey base-body area may remain anywhere."
-   ],
-   "widgets_values_named": {
-    "kind": "sheet prompt",
-    "text": "Image 1 is the character concept in two views side by side: its FRONT on the left half and its BACK on the right half (one character, not two). Take the design of the back and of every surface the front does not show from these two views (the side views follow from them; invent nothing they do not show), but never their pose: the pose, legs, feet and proportions always come from Image 2. Image 2 is a four-view character sheet of a neutral base body, in a 2x2 grid: FRONT view top-left, LEFT SIDE view top-right (profile facing the left of the image), BACK view bottom-left, RIGHT SIDE view bottom-right (profile facing the right of the image). Redraw the character of Image 1 on the base body of Image 2, in ALL FOUR views, with the same design, colors, materials and details in every view. Image 1 gives only the design (shapes, colours, materials, clothing, accessories), never the pose: the body, legs and feet are those of Image 2.\n\nKeep everything from Image 2 perfectly aligned: same grid, same positions, same scale, same canvas size, same pose, same arm and leg placement, same camera angles and framing. The head top, shoulders, waist and feet sit at the same heights in all four views. Clothing and accessories fit the body volume; hats and anything the character of Image 1 has on top of its head may extend above the head. Add no body part that Image 1 does not have.\n\nFront view: the face of Image 1. Side views: clean profiles, mirror images of each other in silhouette, each showing only its near side. Back view: no face visible, the back of the outfit; it is the character turned around, so hats, hoods, helmets, bandanas, hair pieces and other headwear show their back and sit in the same place on the head as in the front view, covering what is behind them (ears, hair) exactly as seen from behind; knots and loose ends that are at the back of the character are shown there. Nothing that is in front of the character in the front view (brims, visors, goggle lenses, emblems, scarves and neckerchief knots, buttons, buckles, badges) is drawn over the back of the head or body.\n\nDesign consistency: Reproduce exclusively the clothing, accessories, props and physical features explicitly visible or clearly established in Image 1. Image 1 is the sole authority for the character's design. Never invent, add, assume or introduce accessories, clothing, equipment or decorative elements that are not present in Image 1. This includes glasses, goggles, eyewear, jewelry, hats, straps, badges and other optional accessories. If an element is absent from Image 1, it must remain absent in all four views. Each view must faithfully represent the same original character, showing only the existing design elements from the appropriate angle.\n\nArms and hands: exactly as in Image 2 in every view: the same arm position, the same hand position, the same hand shape and the same hand orientation. Arms straight out to the sides in line with the shoulders; in both side views the near hand sits exactly in front of the shoulder at the same depth as the body's centre line, never swung forward or backward, and the two side views show it at the same place.\n\nHands: the hands belong to the character of Image 1 and are made of exactly the same material, colour and surface as its arms, continuing the arm without a change of material; never plain human skin unless the character is human. Gloves only if Image 1 has them. Three fingers pressed together side by side, each finger visible with soft creases, plus a separate thumb on the top edge pointing up; same size and shape as the hands of Image 2, no claws, no extra digits. Count them in every view: each visible hand has exactly three fingers and one thumb, also in the side views where the near hand points at the camera; never four or five fingers. Back view: the hands are seen from behind, so they show their back (the knuckle side), never the palm; the thumb stays on the top edge.\n\nLegs and feet: exactly as in Image 2 in every view: the same leg length, the same space between the legs, the same stance and the same foot positions and directions, whatever the legs of Image 1 do; boots and trousers are drawn around those legs.\n\nMaterials come only from Image 1, part by part: every part keeps the material, colors and pattern it has in Image 1, and a part Image 1 does not show (the back of the head, the back of the outfit) continues the material that part shows in Image 1. Never add a texture, pattern or material that Image 1 does not have. The base body of Image 2 gives only the shape, pose and proportions, never the surface.\n\nStyle: the style of Image 1, plain light grey background, evenly lit, full body, no cast shadows.\n"
    },
    "color": "#2a4a6b",
    "bgcolor": "#1f2f40"
@@ -414,828 +299,6 @@
    "bgcolor": "#1f2f40"
   },
   {
-   "id": 10,
-   "type": "UNETLoader",
-   "pos": [
-    480,
-    0
-   ],
-   "size": [
-    320,
-    120
-   ],
-   "flags": {},
-   "order": 6,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "unet_name",
-     "name": "unet_name",
-     "type": "COMBO",
-     "widget": {
-      "name": "unet_name"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "weight_dtype",
-     "name": "weight_dtype",
-     "type": "COMBO",
-     "widget": {
-      "name": "weight_dtype"
-     },
-     "link": null
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "MODEL",
-     "name": "MODEL",
-     "type": "MODEL",
-     "links": [
-      15
-     ]
-    }
-   ],
-   "title": "MiniMax H3 Image model",
-   "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.46.0",
-    "Node name for S&R": "UNETLoader"
-   },
-   "widgets_values": [
-    "minimax_h3_image_pruned_int8_convrot.safetensors",
-    "default"
-   ],
-   "widgets_values_named": {
-    "unet_name": "minimax_h3_image_pruned_int8_convrot.safetensors",
-    "weight_dtype": "default"
-   },
-   "color": "#254f27",
-   "bgcolor": "#1c301d"
-  },
-  {
-   "id": 11,
-   "type": "CLIPLoader",
-   "pos": [
-    480,
-    140
-   ],
-   "size": [
-    320,
-    120
-   ],
-   "flags": {},
-   "order": 7,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "clip_name",
-     "name": "clip_name",
-     "type": "COMBO",
-     "widget": {
-      "name": "clip_name"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "type",
-     "name": "type",
-     "type": "COMBO",
-     "widget": {
-      "name": "type"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "device",
-     "name": "device",
-     "shape": 7,
-     "type": "COMBO",
-     "widget": {
-      "name": "device"
-     },
-     "link": null
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "CLIP",
-     "name": "CLIP",
-     "type": "CLIP",
-     "links": [
-      7
-     ]
-    }
-   ],
-   "title": "MiniMax H3 text encoder",
-   "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.46.0",
-    "Node name for S&R": "CLIPLoader"
-   },
-   "widgets_values": [
-    "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
-    "minimax",
-    "default"
-   ],
-   "widgets_values_named": {
-    "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
-    "type": "minimax",
-    "device": "default"
-   },
-   "color": "#254f27",
-   "bgcolor": "#1c301d"
-  },
-  {
-   "id": 12,
-   "type": "VAELoader",
-   "pos": [
-    480,
-    280
-   ],
-   "size": [
-    320,
-    120
-   ],
-   "flags": {},
-   "order": 8,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "vae_name",
-     "name": "vae_name",
-     "type": "COMBO",
-     "widget": {
-      "name": "vae_name"
-     },
-     "link": null
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "VAE",
-     "name": "VAE",
-     "type": "VAE",
-     "links": [
-      8,
-      20
-     ]
-    }
-   ],
-   "title": "MiniMax H3 Image VAE",
-   "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.46.0",
-    "Node name for S&R": "VAELoader"
-   },
-   "widgets_values": [
-    "minimax_h3_image_vae_fp16.safetensors"
-   ],
-   "widgets_values_named": {
-    "vae_name": "minimax_h3_image_vae_fp16.safetensors"
-   },
-   "color": "#254f27",
-   "bgcolor": "#1c301d"
-  },
-  {
-   "id": 13,
-   "type": "ImageScaleToTotalPixels",
-   "pos": [
-    480,
-    380
-   ],
-   "size": [
-    320,
-    120
-   ],
-   "flags": {},
-   "order": 26,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "image",
-     "name": "image",
-     "type": "IMAGE",
-     "link": 182
-    },
-    {
-     "localized_name": "upscale_method",
-     "name": "upscale_method",
-     "type": "COMBO",
-     "widget": {
-      "name": "upscale_method"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "megapixels",
-     "name": "megapixels",
-     "type": "FLOAT",
-     "widget": {
-      "name": "megapixels"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "resolution_steps",
-     "name": "resolution_steps",
-     "type": "INT",
-     "widget": {
-      "name": "resolution_steps"
-     },
-     "link": null
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "IMAGE",
-     "name": "IMAGE",
-     "type": "IMAGE",
-     "links": [
-      9
-     ]
-    }
-   ],
-   "title": "Front concept (Image 1)",
-   "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.46.0",
-    "Node name for S&R": "ImageScaleToTotalPixels"
-   },
-   "widgets_values": [
-    "lanczos",
-    1,
-    32
-   ],
-   "widgets_values_named": {
-    "upscale_method": "lanczos",
-    "megapixels": 2,
-    "resolution_steps": 32
-   },
-   "color": "#254f27",
-   "bgcolor": "#1c301d"
-  },
-  {
-   "id": 14,
-   "type": "ImageScaleToTotalPixels",
-   "pos": [
-    480,
-    520
-   ],
-   "size": [
-    320,
-    120
-   ],
-   "flags": {},
-   "order": 19,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "image",
-     "name": "image",
-     "type": "IMAGE",
-     "link": 5
-    },
-    {
-     "localized_name": "upscale_method",
-     "name": "upscale_method",
-     "type": "COMBO",
-     "widget": {
-      "name": "upscale_method"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "megapixels",
-     "name": "megapixels",
-     "type": "FLOAT",
-     "widget": {
-      "name": "megapixels"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "resolution_steps",
-     "name": "resolution_steps",
-     "type": "INT",
-     "widget": {
-      "name": "resolution_steps"
-     },
-     "link": null
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "IMAGE",
-     "name": "IMAGE",
-     "type": "IMAGE",
-     "links": [
-      6,
-      185
-     ]
-    }
-   ],
-   "title": "Left view template at 1 MP (sets the size)",
-   "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.46.0",
-    "Node name for S&R": "ImageScaleToTotalPixels"
-   },
-   "widgets_values": [
-    "lanczos",
-    1,
-    32
-   ],
-   "widgets_values_named": {
-    "upscale_method": "lanczos",
-    "megapixels": 2,
-    "resolution_steps": 32
-   },
-   "color": "#254f27",
-   "bgcolor": "#1c301d"
-  },
-  {
-   "id": 15,
-   "type": "GetImageSize",
-   "pos": [
-    480,
-    660
-   ],
-   "size": [
-    320,
-    120
-   ],
-   "flags": {},
-   "order": 24,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "image",
-     "name": "image",
-     "type": "IMAGE",
-     "link": 6
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "width",
-     "name": "width",
-     "type": "INT",
-     "links": [
-      12
-     ]
-    },
-    {
-     "localized_name": "height",
-     "name": "height",
-     "type": "INT",
-     "links": [
-      13
-     ]
-    },
-    {
-     "localized_name": "batch_size",
-     "name": "batch_size",
-     "type": "INT",
-     "links": []
-    }
-   ],
-   "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.46.0",
-    "Node name for S&R": "GetImageSize"
-   },
-   "color": "#254f27",
-   "bgcolor": "#1c301d"
-  },
-  {
-   "id": 16,
-   "type": "MiniMaxH3ImageConditioning",
-   "pos": [
-    840,
-    0
-   ],
-   "size": [
-    420,
-    296
-   ],
-   "flags": {},
-   "order": 27,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "clip",
-     "name": "clip",
-     "type": "CLIP",
-     "link": 7
-    },
-    {
-     "localized_name": "vae",
-     "name": "vae",
-     "shape": 7,
-     "type": "VAE",
-     "link": 8
-    },
-    {
-     "localized_name": "image_0",
-     "name": "images.image_0",
-     "shape": 7,
-     "type": "IMAGE",
-     "link": 9
-    },
-    {
-     "localized_name": "image_1",
-     "name": "images.image_1",
-     "shape": 7,
-     "type": "IMAGE",
-     "link": 184
-    },
-    {
-     "localized_name": "image_2",
-     "name": "images.image_2",
-     "shape": 7,
-     "type": "IMAGE",
-     "link": 185
-    },
-    {
-     "localized_name": "image_3",
-     "name": "images.image_3",
-     "shape": 7,
-     "type": "IMAGE",
-     "link": null
-    },
-    {
-     "localized_name": "image_4",
-     "name": "images.image_4",
-     "shape": 7,
-     "type": "IMAGE",
-     "link": null
-    },
-    {
-     "localized_name": "image_5",
-     "name": "images.image_5",
-     "shape": 7,
-     "type": "IMAGE",
-     "link": null
-    },
-    {
-     "localized_name": "prompt",
-     "name": "prompt",
-     "type": "STRING",
-     "widget": {
-      "name": "prompt"
-     },
-     "link": 11
-    },
-    {
-     "localized_name": "width",
-     "name": "width",
-     "type": "INT",
-     "widget": {
-      "name": "width"
-     },
-     "link": 12
-    },
-    {
-     "localized_name": "height",
-     "name": "height",
-     "type": "INT",
-     "widget": {
-      "name": "height"
-     },
-     "link": 13
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "positive",
-     "name": "positive",
-     "type": "CONDITIONING",
-     "links": [
-      14,
-      16
-     ]
-    },
-    {
-     "localized_name": "LATENT",
-     "name": "LATENT",
-     "type": "LATENT",
-     "links": [
-      18
-     ]
-    }
-   ],
-   "title": "Left view: Image 1 concept (front|back), Image 2 base body",
-   "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.46.0",
-    "Node name for S&R": "MiniMaxH3ImageConditioning"
-   },
-   "widgets_values": [
-    "",
-    0,
-    0
-   ],
-   "widgets_values_named": {
-    "prompt": "",
-    "width": 0,
-    "height": 0
-   },
-   "color": "#254f27",
-   "bgcolor": "#1c301d"
-  },
-  {
-   "id": 17,
-   "type": "ConditioningZeroOut",
-   "pos": [
-    840,
-    320
-   ],
-   "size": [
-    320,
-    120
-   ],
-   "flags": {},
-   "order": 28,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "conditioning",
-     "name": "conditioning",
-     "type": "CONDITIONING",
-     "link": 14
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "CONDITIONING",
-     "name": "CONDITIONING",
-     "type": "CONDITIONING",
-     "links": [
-      17
-     ]
-    }
-   ],
-   "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.46.0",
-    "Node name for S&R": "ConditioningZeroOut"
-   },
-   "color": "#254f27",
-   "bgcolor": "#1c301d"
-  },
-  {
-   "id": 18,
-   "type": "KSampler",
-   "pos": [
-    840,
-    400
-   ],
-   "size": [
-    340,
-    262
-   ],
-   "flags": {},
-   "order": 29,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "model",
-     "name": "model",
-     "type": "MODEL",
-     "link": 15
-    },
-    {
-     "localized_name": "positive",
-     "name": "positive",
-     "type": "CONDITIONING",
-     "link": 16
-    },
-    {
-     "localized_name": "negative",
-     "name": "negative",
-     "type": "CONDITIONING",
-     "link": 17
-    },
-    {
-     "localized_name": "latent_image",
-     "name": "latent_image",
-     "type": "LATENT",
-     "link": 18
-    },
-    {
-     "localized_name": "seed",
-     "name": "seed",
-     "type": "INT",
-     "widget": {
-      "name": "seed"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "steps",
-     "name": "steps",
-     "type": "INT",
-     "widget": {
-      "name": "steps"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "cfg",
-     "name": "cfg",
-     "type": "FLOAT",
-     "widget": {
-      "name": "cfg"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "sampler_name",
-     "name": "sampler_name",
-     "type": "COMBO",
-     "widget": {
-      "name": "sampler_name"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "scheduler",
-     "name": "scheduler",
-     "type": "COMBO",
-     "widget": {
-      "name": "scheduler"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "denoise",
-     "name": "denoise",
-     "type": "FLOAT",
-     "widget": {
-      "name": "denoise"
-     },
-     "link": null
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "LATENT",
-     "name": "LATENT",
-     "type": "LATENT",
-     "links": [
-      19
-     ]
-    }
-   ],
-   "title": "KSampler (6 steps)",
-   "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.46.0",
-    "Node name for S&R": "KSampler"
-   },
-   "widgets_values": [
-    1,
-    "randomize",
-    6,
-    1,
-    "euler",
-    "simple",
-    1
-   ],
-   "widgets_values_named": {
-    "seed": 1,
-    "control_after_generate": "randomize",
-    "steps": 6,
-    "cfg": 1,
-    "sampler_name": "euler",
-    "scheduler": "simple",
-    "denoise": 1
-   },
-   "color": "#254f27",
-   "bgcolor": "#1c301d"
-  },
-  {
-   "id": 19,
-   "type": "VAEDecode",
-   "pos": [
-    840,
-    700
-   ],
-   "size": [
-    320,
-    120
-   ],
-   "flags": {},
-   "order": 30,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "samples",
-     "name": "samples",
-     "type": "LATENT",
-     "link": 19
-    },
-    {
-     "localized_name": "vae",
-     "name": "vae",
-     "type": "VAE",
-     "link": 20
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "IMAGE",
-     "name": "IMAGE",
-     "type": "IMAGE",
-     "links": [
-      21,
-      164,
-      167
-     ]
-    }
-   ],
-   "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.46.0",
-    "Node name for S&R": "VAEDecode"
-   },
-   "color": "#254f27",
-   "bgcolor": "#1c301d"
-  },
-  {
-   "id": 20,
-   "type": "DEOSSaveImage",
-   "pos": [
-    840,
-    800
-   ],
-   "size": [
-    420,
-    420
-   ],
-   "flags": {},
-   "order": 31,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "image",
-     "name": "image",
-     "type": "IMAGE",
-     "link": 21
-    },
-    {
-     "localized_name": "character_id",
-     "name": "character_id",
-     "type": "STRING",
-     "link": 22
-    },
-    {
-     "localized_name": "suffix",
-     "name": "suffix",
-     "type": "STRING",
-     "widget": {
-      "name": "suffix"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "folder",
-     "name": "folder",
-     "type": "STRING",
-     "widget": {
-      "name": "folder"
-     },
-     "link": null
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "file",
-     "name": "file",
-     "type": "STRING",
-     "links": []
-    }
-   ],
-   "title": "OUTPUT · <ID>_sheet.png",
-   "properties": {
-    "cnr_id": "comfyui-workflow-encrypt",
-    "ver": "1.0.0",
-    "Node name for S&R": "DEOSSaveImage"
-   },
-   "widgets_values": [
-    "sheet",
-    "DEOS"
-   ],
-   "widgets_values_named": {
-    "suffix": "sheet",
-    "folder": "DEOS"
-   },
-   "color": "#6b4a1f",
-   "bgcolor": "#40301a"
-  },
-  {
    "id": 22,
    "type": "LoadBackgroundRemovalModel",
    "pos": [
@@ -1361,7 +424,7 @@
      "localized_name": "image",
      "name": "image",
      "type": "IMAGE",
-     "link": 164
+     "link": 189
     }
    ],
    "outputs": [
@@ -1461,7 +524,7 @@
      "localized_name": "left",
      "name": "left",
      "type": "IMAGE",
-     "link": 167
+     "link": 190
     },
     {
      "localized_name": "left_mask",
@@ -7688,84 +6751,6 @@
    ]
   },
   {
-   "id": 111,
-   "type": "ImageScaleToTotalPixels",
-   "pos": [
-    480,
-    250
-   ],
-   "size": [
-    320,
-    120
-   ],
-   "flags": {},
-   "order": 27,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "image",
-     "name": "image",
-     "type": "IMAGE",
-     "link": 183
-    },
-    {
-     "localized_name": "upscale_method",
-     "name": "upscale_method",
-     "type": "COMBO",
-     "widget": {
-      "name": "upscale_method"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "megapixels",
-     "name": "megapixels",
-     "type": "FLOAT",
-     "widget": {
-      "name": "megapixels"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "resolution_steps",
-     "name": "resolution_steps",
-     "type": "INT",
-     "widget": {
-      "name": "resolution_steps"
-     },
-     "link": null
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "IMAGE",
-     "name": "IMAGE",
-     "type": "IMAGE",
-     "links": [
-      184
-     ]
-    }
-   ],
-   "title": "Back concept (Image 2)",
-   "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.46.0",
-    "Node name for S&R": "ImageScaleToTotalPixels"
-   },
-   "widgets_values": [
-    "lanczos",
-    1,
-    32
-   ],
-   "widgets_values_named": {
-    "upscale_method": "lanczos",
-    "megapixels": 2,
-    "resolution_steps": 32
-   },
-   "color": "#254f27",
-   "bgcolor": "#1c301d"
-  },
-  {
    "id": 112,
    "type": "ComfySwitchNode",
    "pos": [
@@ -7823,6 +6808,69 @@
    "widgets_values": [
     false
    ]
+  },
+  {
+   "id": 113,
+   "type": "LoadImage",
+   "pos": [
+    -545,
+    714
+   ],
+   "size": [
+    228.6265625,
+    300
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "image",
+     "name": "image",
+     "type": "COMBO",
+     "widget": {
+      "name": "image"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "choose file to upload",
+     "name": "upload",
+     "type": "IMAGEUPLOAD",
+     "widget": {
+      "name": "upload"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      188
+     ]
+    },
+    {
+     "localized_name": "MASK",
+     "name": "MASK",
+     "type": "MASK",
+     "links": []
+    }
+   ],
+   "title": "INPUT · Left concept (upload yours)",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.46.0",
+    "Node name for S&R": "LoadImage"
+   },
+   "widgets_values": [
+    "DEOS_example_left.png",
+    "image"
+   ],
+   "color": "#2a4a6b",
+   "bgcolor": "#1f2f40"
   }
  ],
  "links": [
@@ -7849,94 +6897,6 @@
    2,
    2,
    "IMAGE"
-  ],
-  [
-   5,
-   3,
-   0,
-   14,
-   0,
-   "IMAGE"
-  ],
-  [
-   6,
-   14,
-   0,
-   15,
-   0,
-   "IMAGE"
-  ],
-  [
-   14,
-   16,
-   0,
-   17,
-   0,
-   "CONDITIONING"
-  ],
-  [
-   15,
-   10,
-   0,
-   18,
-   0,
-   "MODEL"
-  ],
-  [
-   16,
-   16,
-   0,
-   18,
-   1,
-   "CONDITIONING"
-  ],
-  [
-   17,
-   17,
-   0,
-   18,
-   2,
-   "CONDITIONING"
-  ],
-  [
-   18,
-   16,
-   1,
-   18,
-   3,
-   "LATENT"
-  ],
-  [
-   19,
-   18,
-   0,
-   19,
-   0,
-   "LATENT"
-  ],
-  [
-   20,
-   12,
-   0,
-   19,
-   1,
-   "VAE"
-  ],
-  [
-   21,
-   19,
-   0,
-   20,
-   0,
-   "IMAGE"
-  ],
-  [
-   22,
-   1,
-   0,
-   20,
-   1,
-   "STRING"
   ],
   [
    24,
@@ -8891,66 +7851,10 @@
    "MESH"
   ],
   [
-   7,
-   11,
-   0,
-   16,
-   0,
-   "CLIP"
-  ],
-  [
-   8,
-   12,
-   0,
-   16,
-   1,
-   "VAE"
-  ],
-  [
-   9,
-   13,
-   0,
-   16,
-   2,
-   "IMAGE"
-  ],
-  [
-   11,
-   4,
-   0,
-   16,
-   8,
-   "STRING"
-  ],
-  [
-   12,
-   15,
-   0,
-   16,
-   9,
-   "INT"
-  ],
-  [
-   13,
-   15,
-   1,
-   16,
-   10,
-   "INT"
-  ],
-  [
    163,
    2,
    0,
    23,
-   1,
-   "IMAGE"
-  ],
-  [
-   164,
-   19,
-   0,
-   24,
    1,
    "IMAGE"
   ],
@@ -8968,14 +7872,6 @@
    0,
    26,
    0,
-   "IMAGE"
-  ],
-  [
-   167,
-   19,
-   0,
-   26,
-   2,
    "IMAGE"
   ],
   [
@@ -9091,38 +7987,6 @@
    "*"
   ],
   [
-   182,
-   2,
-   0,
-   13,
-   0,
-   "IMAGE"
-  ],
-  [
-   183,
-   2,
-   1,
-   111,
-   0,
-   "IMAGE"
-  ],
-  [
-   184,
-   111,
-   0,
-   16,
-   3,
-   "IMAGE"
-  ],
-  [
-   185,
-   14,
-   0,
-   16,
-   4,
-   "IMAGE"
-  ],
-  [
    187,
    58,
    0,
@@ -9145,12 +8009,36 @@
    59,
    0,
    "MESH"
+  ],
+  [
+   188,
+   113,
+   0,
+   2,
+   3,
+   "IMAGE"
+  ],
+  [
+   189,
+   2,
+   3,
+   24,
+   1,
+   "IMAGE"
+  ],
+  [
+   190,
+   2,
+   3,
+   26,
+   2,
+   "IMAGE"
   ]
  ],
  "groups": [
   {
    "id": 1,
-   "title": "1 · Inputs",
+   "title": "1 · Inputs (front, back and left from the 2D pipeline)",
    "bounding": [
     -20,
     -60,
@@ -9158,18 +8046,6 @@
     1440
    ],
    "color": "#2a4a6b",
-   "flags": {}
-  },
-  {
-   "id": 2,
-   "title": "2 · Model Sheet (MiniMax H3 Image, left view only)",
-   "bounding": [
-    460,
-    -60,
-    820,
-    1460
-   ],
-   "color": "#254f27",
    "flags": {}
   },
   {
