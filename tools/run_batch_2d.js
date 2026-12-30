@@ -8,7 +8,7 @@
   const ids = [1, 2, 3, 4, 5].map(i => 'test_0' + i);
   window.__batch = [];
   for (let i = 0; i < ids.length; i++) {
-    set(1, 'text', ids[i]) ;                         // node 1: DEOSCharacterId
+    set(1, 'character_id', ids[i]);                  // node 1: DEOSCharacterId
     W(N(2), 'control_after_generate').value = 'fixed'; set(2, 'seed', 101 + i);   // keywords (the character)
     W(N(40), 'control_after_generate').value = 'fixed'; set(40, 'seed', 201 + i); // candidate seeds
     const t0 = performance.now();
