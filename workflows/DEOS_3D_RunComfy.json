@@ -100,14 +100,14 @@
      "widget": {
       "name": "folder"
      },
-     "link": 188
+     "link": null
     },
     {
      "localized_name": "left",
      "name": "left",
      "shape": 7,
      "type": "IMAGE",
-     "link": null
+     "link": 188
     }
    ],
    "outputs": [
@@ -8015,7 +8015,7 @@
    113,
    0,
    2,
-   3,
+   4,
    "IMAGE"
   ],
   [

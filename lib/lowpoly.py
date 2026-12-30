@@ -61,8 +61,26 @@ def sculta(V, F, tmp: Path, faces: int) -> Path:
     return out
 
 
+def _fast_bpy(V, F, tmp: Path, faces: int) -> Path:
+    """No fast_simplification (e.g. a Windows PC): Blender's collapse decimation in the DEOS bpy environment."""
+    import sys
+    import trimesh
+    sys.path.insert(0, str(HERE)) if str(HERE) not in sys.path else None
+    from nodes3d import bpy_python
+    trimesh.Trimesh(V, F, process=False).export(tmp / "high.glb")
+    out = tmp / "low.glb"
+    r = subprocess.run([bpy_python(), str(HERE / "lib" / "lowpoly_bpy.py"), "--", str(tmp / "high.glb"), str(out), str(faces)],
+                       cwd=str(tmp), capture_output=True, text=True, timeout=900)
+    if not out.is_file():
+        raise RuntimeError("bpy decimate failed: " + " | ".join([l for l in (r.stdout + r.stderr).splitlines() if l.strip()][-4:]))
+    return out
+
+
 def fast(V, F, tmp: Path, faces: int) -> Path:
-    import fast_simplification
+    try:
+        import fast_simplification
+    except ImportError:
+        return _fast_bpy(V, F, tmp, faces)
     import numpy as np
     import trimesh
     m = trimesh.Trimesh(V, F, process=True)
