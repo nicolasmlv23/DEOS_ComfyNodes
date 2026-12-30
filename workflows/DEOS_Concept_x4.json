@@ -1,8 +1,8 @@
 {
  "id": "00000000-0000-4000-8000-000000000000",
  "revision": 0,
- "last_node_id": 81,
- "last_link_id": 121,
+ "last_node_id": 91,
+ "last_link_id": 144,
  "nodes": [
   {
    "id": 1,
@@ -138,7 +138,7 @@
      "name": "IMAGE",
      "type": "IMAGE",
      "links": [
-      16
+      122
      ]
     },
     {
@@ -262,7 +262,7 @@
    },
    "widgets_values": [
     "concept prompt",
-    "Using Image 1 as the exact base, redesign the character according to the CHARACTER DESCRIPTION below. Image 1 shows ONE character in TWO views side by side on the same canvas: the FRONT view on the left (facing the camera) and the BACK view on the right (the same character turned around, seen from directly behind). Redraw both views as the same character, with the same design, colors and materials in both.\n\nPose: the pose is always the one of Image 1, in both views (a T-pose: arms stretched straight out to the sides, horizontal, hands open, thumbs up, legs straight and slightly apart). The CHARACTER DESCRIPTION never changes the pose: ignore any pose, gesture or action in it, and do not raise, bend or move any arm, hand or leg.\n\nKeep everything from Image 1 perfectly aligned: both figures stay exactly where they are, same scale, same canvas size, same silhouettes, same head size, same pose, same arm and leg placement, same camera angles, same framing. The head top, shoulders, waist and feet sit at the same heights in both views. Do not move, resize, crop, or reshape anything. Clothing and accessories fit the body volume; hats and anything the character has on top of its head may extend above the head, but the body, face and feet stay in exactly the same positions as Image 1. Add no body part that the CHARACTER DESCRIPTION does not mention.\n\nFRONT VIEW (left):\nEyes: keep the exact same eye size, shape, position, spacing and eyelids as Image 1, with the same friendly smile in the same position. Only the iris color may change, if the CHARACTER DESCRIPTION specifies one. The pupil size stays the same. Both irises are always exactly the same colour, shape and size, mirrored left and right.\nEyebrows and eyelashes: the ones in Image 1 are only a guide for position, size and shape. Redo them in the character's own material and colour, a little darker than the face. Never copy their colour from Image 1, no human hair, no plain brown, unless that is the character's own colour. If the character would not have eyebrows or eyelashes, keep only a soft eyelid edge in the same position.\nNose and mouth: keep the same position, size, expression and friendly smile as Image 1, but redraw their shape and material as the nose and mouth of the animal, creature or object in the CHARACTER DESCRIPTION (a snout, beak, muzzle, small nostrils, and so on), in the same material as the face. Never leave the human-style nose and mouth of Image 1 if the character's species has a different one. If the character has no nose or no mouth (a plant, a vegetable, an object), improvise a simple, cute one that fits its material, in the same place as Image 1, always keeping the smile.\n\nBACK VIEW (right):\nNo face, no eyes, no nose, no mouth: the back of the head and the back of the body, in the same materials as the front. It is the front view turned around: every hat, bandana, piece of clothing and accessory is seen from behind, at the same place on the body and the same height as in the front view. Knots, ties and loose ends that the description puts at the back are shown here. Nothing that is on the front of the character (emblems, badges, brims seen from the front, neckerchief knots, buttons, buckles, scars on the face) is drawn on the back. Hats and headwear cover the back of the head exactly as seen from behind; ears and anything growing from the head come out at the same place as in the front view. Clothing that goes around the body (vests, life jackets, jackets, shirts, coats, belts, straps) is drawn on the back too, seen from behind; only the details on its front (buttons, buckles, zips, emblems, pockets) are left out.\n\nHair: exactly the hair of the CHARACTER DESCRIPTION, nothing more: short hair stays short, and never add a ponytail, braid, bun or long hair that the description does not name. At the front and the sides of the head nothing ends below the chin (fringe, side locks, ribbons, tassels, straps), in both views. Only if the description names long hair: it falls straight down the middle of the back, never over a shoulder, never in front of the body, never touching the arms.\n\nBoth views: every prop, accessory and piece of clothing appears in both views, seen from that view's side; none is left out, none is added. Asymmetric details stay on the same side of the character: what is on the character's right is on the left of the front view and on the right of the back view. Any parts that come in pairs on the head are identical and mirrored left and right of the head's center line, and at the same heights in both views. Anything that grows from the head stays attached to the head, never to the surface of a hat or helmet; if a hat covers it, it comes out through a hole in the hat.\n\nHands: the hands belong to the character and are made of exactly the same material, colour and surface as its arms, continuing the arm without a change of material. Never plain human skin unless the character is human. Gloves only if the CHARACTER DESCRIPTION mentions them. Each hand has exactly FOUR digits in total: three fingers pressed together side by side, pointing straight outward along the arm, and ONE thumb on the TOP edge of the hand, pointing UP, separate from the fingers. Front view: the palm faces the camera. Back view: the back of the hand (the knuckle side) faces the camera, never the palm, and the thumb stays on the top edge. Count them: 3 + 1 = 4. Never a fifth digit, never two thumbs, never any finger or thumb on the bottom edge of the hand. Same size and shape as the hands of Image 1, no claws.\n\nDetail and consistency: the same level of finish everywhere, in both views. Clothing has visible seams, folds and small hardware with believable thickness and wear. Edges are slightly rounded and bevelled, never razor sharp. The head, hands, feet and accessories are as detailed as the rest. More detail never means new shapes, new parts, new materials or different colours.\n\nFabrics and surfaces: each material looks like itself at close range: matte cotton, soft felt, smooth polished leather, brushed metal. Fabrics are smooth and plain. Never a repeating pattern, motif, scales, waves, chevrons, quilting, embossing or print on any surface, unless the CHARACTER DESCRIPTION names that pattern for that part.\n\nFur, skin and hair: an animal character is covered in soft, fluffy fur with fine, visible individual strands everywhere, the face, cheeks, muzzle, ears and hands included; never smooth human-looking skin, never a plastic or rubber surface. A human character has smooth, soft skin and no fur. Hair is real, soft hair with fine strands, separated locks and a natural sheen, never a solid, sculpted or plastic-looking shape.\n\nEars: an animal character always has the ears of its species, clearly visible, at the size and place that species has them; headwear sits between or behind the ears, or the ears come out through holes in it, never hidden under it.\n\nMaterials: every part has only the material the CHARACTER DESCRIPTION gives it. The back and sides of each part continue the same material as its front. Never add a texture, pattern or material that the description does not mention, and ignore any texture of the neutral base body of Image 1.\n\nStyle: adorable, appealing character, Pixar-style 3D render, premium animated feature film quality, fine detail, soft studio three-point lighting with a gentle rim light, physically based materials, clean plain surfaces, soft ambient occlusion in creases, smooth anti-aliased edges, plain light grey background, evenly lit, two full-body views side by side (front on the left, back on the right), no cast shadows, no text, no watermark.\n\nCHARACTER DESCRIPTION: {CHARACTER_DESCRIPTION}\n"
+    "Using Image 1 as the exact base, redesign the character according to the CHARACTER DESCRIPTION below. Image 1 shows ONE character in a FRONT view (facing the camera). Redraw it as the character of the CHARACTER DESCRIPTION. The output is ONE single front view of ONE character: never a back view, never two figures, no sheet layout.\n\nPose: the pose is always the one of Image 1 (a T-pose: arms stretched straight out to the sides, horizontal, hands open, thumbs up, legs straight and slightly apart). The CHARACTER DESCRIPTION never changes the pose: ignore any pose, gesture or action in it, and do not raise, bend or move any arm, hand or leg.\n\nKeep everything from Image 1 perfectly aligned: the figure stays exactly where it is, same scale, same canvas size, same silhouette, same head size, same pose, same arm and leg placement, same camera angles, same framing. The head top, shoulders, waist and feet sit at the same heights as in Image 1. Do not move, resize, crop, or reshape anything. Clothing and accessories fit the body volume; hats and anything the character has on top of its head may extend above the head, but the body, face and feet stay in exactly the same positions as Image 1. Add no body part that the CHARACTER DESCRIPTION does not mention.\n\nFRONT VIEW:\nEyes: keep the exact same eye size, shape, position, spacing and eyelids as Image 1, with the same friendly smile in the same position. Only the iris color may change, if the CHARACTER DESCRIPTION specifies one. The pupil size stays the same. Both irises are always exactly the same colour, shape and size, mirrored left and right.\nEyebrows and eyelashes: the ones in Image 1 are only a guide for position, size and shape. Redo them in the character's own material and colour, a little darker than the face. Never copy their colour from Image 1, no human hair, no plain brown, unless that is the character's own colour. If the character would not have eyebrows or eyelashes, keep only a soft eyelid edge in the same position.\nNose and mouth: keep the same position, size, expression and friendly smile as Image 1, but redraw their shape and material as the nose and mouth of the animal, creature or object in the CHARACTER DESCRIPTION (a snout, beak, muzzle, small nostrils, and so on), in the same material as the face. Never leave the human-style nose and mouth of Image 1 if the character's species has a different one. If the character has no nose or no mouth (a plant, a vegetable, an object), improvise a simple, cute one that fits its material, in the same place as Image 1, always keeping the smile.\n\nHair: exactly the hair of the CHARACTER DESCRIPTION, nothing more: short hair stays short, and never add a ponytail, braid, bun or long hair that the description does not name. At the front and the sides of the head nothing ends below the chin (fringe, side locks, ribbons, tassels, straps), in this view. If the description names long hair, it hangs behind the body, never over a shoulder, never in front of the body, never touching the arms.\n\nEvery prop, accessory and piece of clothing is shown; none is left out, none is added. Asymmetric details stay on the same side of the character: what is on the character's right is on the left of the image. Any parts that come in pairs on the head are identical and mirrored left and right of the head's center line, and at the same heights. Anything that grows from the head stays attached to the head, never to the surface of a hat or helmet; if a hat covers it, it comes out through a hole in the hat.\n\nHands: the hands belong to the character and are made of exactly the same material, colour and surface as its arms, continuing the arm without a change of material. Never plain human skin unless the character is human. Gloves only if the CHARACTER DESCRIPTION mentions them. Each hand has exactly FOUR digits in total: three fingers pressed together side by side, pointing straight outward along the arm, and ONE thumb on the TOP edge of the hand, pointing UP, separate from the fingers. The palm faces the camera and the thumb stays on the top edge. Count them: 3 + 1 = 4. Never a fifth digit, never two thumbs, never any finger or thumb on the bottom edge of the hand. Same size and shape as the hands of Image 1, no claws.\n\nDetail and consistency: the same level of finish everywhere. Clothing has visible seams, folds and small hardware with believable thickness and wear. Edges are slightly rounded and bevelled, never razor sharp. The head, hands, feet and accessories are as detailed as the rest. More detail never means new shapes, new parts, new materials or different colours.\n\nFabrics and surfaces: each material looks like itself at close range: matte cotton, soft felt, smooth polished leather, brushed metal. Fabrics are smooth and plain. Never a repeating pattern, motif, scales, waves, chevrons, quilting, embossing or print on any surface, unless the CHARACTER DESCRIPTION names that pattern for that part.\n\nFur, skin and hair: an animal character is covered in soft, fluffy fur with fine, visible individual strands everywhere, the face, cheeks, muzzle, ears and hands included; never smooth human-looking skin, never a plastic or rubber surface. A human character has smooth, soft skin and no fur. Hair is real, soft hair with fine strands, separated locks and a natural sheen, never a solid, sculpted or plastic-looking shape.\n\nEars: an animal character always has the ears of its species, clearly visible, at the size and place that species has them; headwear sits between or behind the ears, or the ears come out through holes in it, never hidden under it.\n\nMaterials: every part has only the material the CHARACTER DESCRIPTION gives it. The back and sides of each part continue the same material as its front. Never add a texture, pattern or material that the description does not mention, and ignore any texture of the neutral base body of Image 1.\n\nStyle: adorable, appealing character, Pixar-style 3D render, premium animated feature film quality, fine detail, soft studio three-point lighting with a gentle rim light, physically based materials, clean plain surfaces, soft ambient occlusion in creases, smooth anti-aliased edges, plain light grey background, evenly lit, one full-body front view, no cast shadows, no text, no watermark.\n\nCHARACTER DESCRIPTION: {CHARACTER_DESCRIPTION}\n"
    ],
    "title": "INPUT · Concept prompt ({CHARACTER_DESCRIPTION})",
    "color": "#2a4a6b",
@@ -655,7 +655,8 @@
       41,
       54,
       67,
-      114
+      114,
+      136
      ]
     }
    ],
@@ -692,7 +693,8 @@
      "type": "CLIP",
      "links": [
       18,
-      111
+      111,
+      133
      ]
     }
    ],
@@ -735,7 +737,9 @@
       60,
       73,
       112,
-      119
+      119,
+      134,
+      141
      ]
     }
    ],
@@ -768,7 +772,7 @@
      "localized_name": "image",
      "name": "image",
      "type": "IMAGE",
-     "link": 16
+     "link": 123
     }
    ],
    "outputs": [
@@ -787,10 +791,10 @@
    },
    "widgets_values": [
     "lanczos",
-    2.0,
+    1.0,
     32
    ],
-   "title": "Base sheet at 2 MP (2048 x 1024)",
+   "title": "Base front at 1 MP (1024 x 1024)",
    "color": "#254f27",
    "bgcolor": "#1c301d"
   },
@@ -950,7 +954,7 @@
     0,
     0
    ],
-   "title": "MiniMax H3 Image Conditioning (Image 1 = base sheet)",
+   "title": "MiniMax H3 Image Conditioning (Image 1 = base front)",
    "color": "#254f27",
    "bgcolor": "#1c301d"
   },
@@ -1992,7 +1996,7 @@
    },
    "widgets_values": [
     "qa prompt",
-    "You are the strict quality checker of a 3D game's character concepts. The image is one character sheet: the FRONT view on the left half and the BACK view on the right half, T-pose, plain background.\n\nThe character should be: {SPECIES}.\nIts description: {DESCRIPTION}\n\nFirst LOOK and COUNT in the front view:\n- ear_count: how many ear shapes are on the head in total: real ears AND any ear shapes on the headwear (ear flaps, ear-shaped bumps on a hat). Count every one you see.\n- eye_count: how many eyes on the face.\n- eye_colour: the iris colour, in one or two words.\n\nThen answer each check with true or false:\n- hair_front: hair, braids, a ponytail, ribbons or straps HANG DOWN below the chin: over a shoulder, on the chest or touching an arm. A fringe, bangs, a mohawk, a bowl cut, a crest or hair on top of the head do NOT count; long hair down the middle of the back does NOT count.\n- ears_missing: {EARS_CHECK}\n- bare_torso: the chest or belly is uncovered (no shirt, no top).\n- pattern: a repeating pattern, scales, waves, chevrons or quilting covers part of the clothes, hat or body.\n- tail: a tail is visible in either view.\n- holding: a hand holds an object.\n- skin_fur: {FUR_CHECK}\n- anatomy: extra or duplicated ears, eyes, limbs or faces, broken hands, or the back view does not show the same character and outfit as the front view. Not about which animal it looks like.\n- species_wrong: it clearly looks like a different animal than {SPECIES}.\n\nFinally \"score\": 1 to 10, be demanding: 9-10 only for a flawless, adorable, beautifully rendered character; any defect lowers it.\n\nAnswer with ONLY this JSON, nothing else:\n{\"ear_count\": <number>, \"eye_count\": <number>, \"eye_colour\": \"<colour>\", \"hair_front\": <true|false>, \"ears_missing\": <true|false>, \"bare_torso\": <true|false>, \"pattern\": <true|false>, \"tail\": <true|false>, \"holding\": <true|false>, \"skin_fur\": <true|false>, \"anatomy\": <true|false>, \"species_wrong\": <true|false>, \"score\": <1-10>, \"notes\": \"<one short sentence about the main defect or strength>\"}\n"
+    "You are the strict quality checker of a 3D game's character concepts. The image is the FRONT view of one character, T-pose, plain background.\n\nThe character should be: {SPECIES}.\nIts description: {DESCRIPTION}\n\nFirst LOOK and COUNT in the image:\n- ear_count: how many ear shapes are on the head in total: real ears AND any ear shapes on the headwear (ear flaps, ear-shaped bumps on a hat). Count every one you see.\n- eye_count: how many eyes on the face.\n- eye_colour: the iris colour, in one or two words.\n\nThen answer each check with true or false:\n- hair_front: hair, braids, a ponytail, ribbons or straps HANG DOWN below the chin: over a shoulder, on the chest or touching an arm. A fringe, bangs, a mohawk, a bowl cut, a crest or hair on top of the head do NOT count; long hair down the middle of the back does NOT count.\n- ears_missing: {EARS_CHECK}\n- bare_torso: the chest or belly is uncovered (no shirt, no top).\n- pattern: a repeating pattern, scales, waves, chevrons or quilting covers part of the clothes, hat or body.\n- tail: a tail is visible.\n- holding: a hand holds an object.\n- skin_fur: {FUR_CHECK}\n- anatomy: extra or duplicated ears, eyes, limbs or faces, broken hands. Not about which animal it looks like.\n- species_wrong: it clearly looks like a different animal than {SPECIES}.\n\nFinally \"score\": 1 to 10, be demanding: 9-10 only for a flawless, adorable, beautifully rendered character; any defect lowers it.\n\nAnswer with ONLY this JSON, nothing else:\n{\"ear_count\": <number>, \"eye_count\": <number>, \"eye_colour\": \"<colour>\", \"hair_front\": <true|false>, \"ears_missing\": <true|false>, \"bare_torso\": <true|false>, \"pattern\": <true|false>, \"tail\": <true|false>, \"holding\": <true|false>, \"skin_fur\": <true|false>, \"anatomy\": <true|false>, \"species_wrong\": <true|false>, \"score\": <1-10>, \"notes\": \"<one short sentence about the main defect or strength>\"}\n"
    ],
    "title": "INPUT · QA checks for the vision model",
    "color": "#6b2a2a",
@@ -2175,8 +2179,10 @@
      "name": "best",
      "type": "IMAGE",
      "links": [
-      95,
-      96
+      96,
+      124,
+      127,
+      143
      ]
     },
     {
@@ -2437,70 +2443,6 @@
    "bgcolor": "#402020"
   },
   {
-   "id": 63,
-   "type": "DEOSSplitImage",
-   "pos": [
-    4420,
-    0
-   ],
-   "size": [
-    300,
-    120
-   ],
-   "flags": {},
-   "order": 41,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "image",
-     "name": "image",
-     "type": "IMAGE",
-     "link": 95
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "view_1",
-     "name": "view_1",
-     "type": "IMAGE",
-     "links": [
-      97,
-      103
-     ]
-    },
-    {
-     "localized_name": "view_2",
-     "name": "view_2",
-     "type": "IMAGE",
-     "links": [
-      99,
-      104
-     ]
-    },
-    {
-     "localized_name": "view_3",
-     "name": "view_3",
-     "type": "IMAGE",
-     "links": []
-    },
-    {
-     "localized_name": "view_4",
-     "name": "view_4",
-     "type": "IMAGE",
-     "links": []
-    }
-   ],
-   "properties": {
-    "Node name for S&R": "DEOSSplitImage"
-   },
-   "widgets_values": [
-    2
-   ],
-   "title": "Cut: front | back",
-   "color": "#254f27",
-   "bgcolor": "#1c301d"
-  },
-  {
    "id": 64,
    "type": "DEOSSaveImage",
    "pos": [
@@ -2519,7 +2461,7 @@
      "localized_name": "image",
      "name": "image",
      "type": "IMAGE",
-     "link": 97
+     "link": 124
     },
     {
      "localized_name": "character_id",
@@ -2566,7 +2508,7 @@
      "localized_name": "image",
      "name": "image",
      "type": "IMAGE",
-     "link": 99
+     "link": 142
     },
     {
      "localized_name": "character_id",
@@ -2630,7 +2572,7 @@
    "type": "LoadImage",
    "pos": [
     4020,
-    980
+    2280
    ],
    "size": [
     320,
@@ -2693,7 +2635,7 @@
    "type": "DEOSText",
    "pos": [
     4020,
-    1380
+    2680
    ],
    "size": [
     420,
@@ -2754,7 +2696,7 @@
    "type": "ImageScaleToTotalPixels",
    "pos": [
     4470,
-    980
+    2280
    ],
    "size": [
     320,
@@ -2768,7 +2710,7 @@
      "localized_name": "image",
      "name": "image",
      "type": "IMAGE",
-     "link": 103
+     "link": 143
     },
     {
      "localized_name": "upscale_method",
@@ -2832,7 +2774,7 @@
    "type": "ImageScaleToTotalPixels",
    "pos": [
     4470,
-    1120
+    2420
    ],
    "size": [
     320,
@@ -2846,7 +2788,7 @@
      "localized_name": "image",
      "name": "image",
      "type": "IMAGE",
-     "link": 104
+     "link": 144
     },
     {
      "localized_name": "upscale_method",
@@ -2886,7 +2828,7 @@
      ]
     }
    ],
-   "title": "Back concept (Image 2)",
+   "title": "Generated back (Image 2)",
    "properties": {
     "cnr_id": "comfy-core",
     "ver": "0.46.0",
@@ -2910,7 +2852,7 @@
    "type": "ImageScaleToTotalPixels",
    "pos": [
     4470,
-    1260
+    2560
    ],
    "size": [
     320,
@@ -2989,7 +2931,7 @@
    "type": "GetImageSize",
    "pos": [
     4470,
-    1400
+    2700
    ],
    "size": [
     320,
@@ -3043,7 +2985,7 @@
    "type": "MiniMaxH3ImageConditioning",
    "pos": [
     4840,
-    980
+    2280
    ],
    "size": [
     420,
@@ -3179,7 +3121,7 @@
    "type": "ConditioningZeroOut",
    "pos": [
     4840,
-    1310
+    2610
    ],
    "size": [
     320,
@@ -3219,7 +3161,7 @@
    "type": "KSampler",
    "pos": [
     4840,
-    1400
+    2700
    ],
    "size": [
     340,
@@ -3350,7 +3292,7 @@
    "type": "VAEDecode",
    "pos": [
     4840,
-    1700
+    3000
    ],
    "size": [
     320,
@@ -3396,7 +3338,7 @@
    "type": "DEOSSaveImage",
    "pos": [
     4840,
-    1820
+    3120
    ],
    "size": [
     420,
@@ -3457,6 +3399,751 @@
    ],
    "color": "#6b4a1f",
    "bgcolor": "#40301a"
+  },
+  {
+   "id": 91,
+   "type": "DEOSSplitImage",
+   "pos": [
+    -20,
+    960
+   ],
+   "size": [
+    300,
+    120
+   ],
+   "flags": {},
+   "order": 41,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "image",
+     "name": "image",
+     "type": "IMAGE",
+     "link": 122
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "view_1",
+     "name": "view_1",
+     "type": "IMAGE",
+     "links": [
+      123
+     ]
+    },
+    {
+     "localized_name": "view_2",
+     "name": "view_2",
+     "type": "IMAGE",
+     "links": []
+    },
+    {
+     "localized_name": "view_3",
+     "name": "view_3",
+     "type": "IMAGE",
+     "links": []
+    },
+    {
+     "localized_name": "view_4",
+     "name": "view_4",
+     "type": "IMAGE",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "DEOSSplitImage"
+   },
+   "widgets_values": [
+    2
+   ],
+   "title": "Base sheet -> front half (Image 1)",
+   "color": "#254f27",
+   "bgcolor": "#1c301d"
+  },
+  {
+   "id": 82,
+   "type": "LoadImage",
+   "pos": [
+    4020,
+    980
+   ],
+   "size": [
+    320,
+    360
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "image",
+     "name": "image",
+     "type": "COMBO",
+     "widget": {
+      "name": "image"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "choose file to upload",
+     "name": "upload",
+     "type": "IMAGEUPLOAD",
+     "widget": {
+      "name": "upload"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      125
+     ]
+    },
+    {
+     "localized_name": "MASK",
+     "name": "MASK",
+     "type": "MASK",
+     "links": []
+    }
+   ],
+   "title": "INPUT · Back view silhouette (pose guide)",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.46.0",
+    "Node name for S&R": "LoadImage"
+   },
+   "widgets_values": [
+    "DEOS_backview_silhouette.png",
+    "image"
+   ],
+   "color": "#2a4a6b",
+   "bgcolor": "#1f2f40"
+  },
+  {
+   "id": 83,
+   "type": "DEOSText",
+   "pos": [
+    4020,
+    1380
+   ],
+   "size": [
+    420,
+    260
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "kind",
+     "name": "kind",
+     "type": "COMBO",
+     "widget": {
+      "name": "kind"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "text",
+     "name": "text",
+     "type": "STRING",
+     "widget": {
+      "name": "text"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "text",
+     "name": "text",
+     "type": "STRING",
+     "links": [
+      126
+     ]
+    }
+   ],
+   "title": "INPUT · Back view prompt",
+   "properties": {
+    "cnr_id": "comfyui-workflow-encrypt",
+    "ver": "1.0.0",
+    "Node name for S&R": "DEOSText"
+   },
+   "widgets_values": [
+    "back prompt",
+    "Output exactly ONE image showing ONE single character seen from directly BEHIND (a strict back view, facing away from the camera), centered, on a plain light grey background. The image contains a single figure only: never a front view, never two figures, no grid, no sheet layout.\n\nImage 1 is the approved FRONT view of the character design. Use it ONLY as the design reference. Image 2 is the BACK view of a neutral base body: a strict view from behind. Draw the character of Image 1 on the base body of Image 2, turned around. Image 2 gives only the pose, proportions, camera angle and framing: keep the same canvas size, the same position and scale, and the head top, shoulders, waist and feet at the same heights. Image 1 is the sole authority for the design: shapes, colours, materials, clothing, accessories and hair. Never add, invent or remove anything that Image 1 does not imply.\n\nIt is the front view turned around: no face, no eyes, no nose, no mouth. The back of the head and the back of the body, in the same materials, colours and level of detail as the front. Every hat, bandana, piece of clothing and accessory is seen from behind, at the same place on the body and the same height as in the front view. Nothing that is on the front of the character (emblems, badges, brims seen from the front, buttons, buckles, scars on the face) is drawn on the back. Hats and headwear cover the back of the head exactly as seen from behind; ears and anything growing from the head come out at the same place as in the front view. Clothing that goes around the body (vests, jackets, shirts, coats, belts, straps) is drawn on the back too; only the details on its front are left out. Knots, ties, tails and long hair that belong at the back are shown. Hair, fur and tails exactly as in the front view, never longer, never added.\n\nHands: the same T-pose as Image 2. Each hand has exactly FOUR digits: three fingers together and ONE thumb on the TOP edge, pointing up. The back of the hand (the knuckle side) faces the camera, never the palm. Same material and colour as the arms.\n\nStyle: the style of Image 1, plain light grey background, evenly lit, full body, no cast shadows, no text. IMPORTANT: Image 2 is ONLY a flat grey silhouette that gives the pose, proportions and camera angle. Its grey colour and shape details are NOT part of the character. Every part of the character (head, fur, hat, clothes, hands, feet, boots) must be fully redesigned from Image 1. No plain, bald, cream or grey base-body area may remain anywhere."
+   ],
+   "color": "#2a4a6b",
+   "bgcolor": "#1f2f40"
+  },
+  {
+   "id": 84,
+   "type": "ImageScaleToTotalPixels",
+   "pos": [
+    4470,
+    980
+   ],
+   "size": [
+    320,
+    120
+   ],
+   "flags": {},
+   "order": 26,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "image",
+     "name": "image",
+     "type": "IMAGE",
+     "link": 127
+    },
+    {
+     "localized_name": "upscale_method",
+     "name": "upscale_method",
+     "type": "COMBO",
+     "widget": {
+      "name": "upscale_method"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "megapixels",
+     "name": "megapixels",
+     "type": "FLOAT",
+     "widget": {
+      "name": "megapixels"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "resolution_steps",
+     "name": "resolution_steps",
+     "type": "INT",
+     "widget": {
+      "name": "resolution_steps"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      128
+     ]
+    }
+   ],
+   "title": "Approved front (Image 1)",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.46.0",
+    "Node name for S&R": "ImageScaleToTotalPixels"
+   },
+   "widgets_values": [
+    "lanczos",
+    1,
+    32
+   ],
+   "widgets_values_named": {
+    "upscale_method": "lanczos",
+    "megapixels": 2,
+    "resolution_steps": 32
+   },
+   "color": "#254f27",
+   "bgcolor": "#1c301d"
+  },
+  {
+   "id": 85,
+   "type": "ImageScaleToTotalPixels",
+   "pos": [
+    4470,
+    1120
+   ],
+   "size": [
+    320,
+    120
+   ],
+   "flags": {},
+   "order": 19,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "image",
+     "name": "image",
+     "type": "IMAGE",
+     "link": 125
+    },
+    {
+     "localized_name": "upscale_method",
+     "name": "upscale_method",
+     "type": "COMBO",
+     "widget": {
+      "name": "upscale_method"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "megapixels",
+     "name": "megapixels",
+     "type": "FLOAT",
+     "widget": {
+      "name": "megapixels"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "resolution_steps",
+     "name": "resolution_steps",
+     "type": "INT",
+     "widget": {
+      "name": "resolution_steps"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      129,
+      130
+     ]
+    }
+   ],
+   "title": "Silhouette at 1 MP (Image 2, sets the size)",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.46.0",
+    "Node name for S&R": "ImageScaleToTotalPixels"
+   },
+   "widgets_values": [
+    "lanczos",
+    1,
+    32
+   ],
+   "widgets_values_named": {
+    "upscale_method": "lanczos",
+    "megapixels": 2,
+    "resolution_steps": 32
+   },
+   "color": "#254f27",
+   "bgcolor": "#1c301d"
+  },
+  {
+   "id": 86,
+   "type": "GetImageSize",
+   "pos": [
+    4470,
+    1260
+   ],
+   "size": [
+    320,
+    120
+   ],
+   "flags": {},
+   "order": 24,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "image",
+     "name": "image",
+     "type": "IMAGE",
+     "link": 130
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "width",
+     "name": "width",
+     "type": "INT",
+     "links": [
+      131
+     ]
+    },
+    {
+     "localized_name": "height",
+     "name": "height",
+     "type": "INT",
+     "links": [
+      132
+     ]
+    },
+    {
+     "localized_name": "batch_size",
+     "name": "batch_size",
+     "type": "INT",
+     "links": []
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.46.0",
+    "Node name for S&R": "GetImageSize"
+   },
+   "color": "#254f27",
+   "bgcolor": "#1c301d"
+  },
+  {
+   "id": 87,
+   "type": "MiniMaxH3ImageConditioning",
+   "pos": [
+    4840,
+    980
+   ],
+   "size": [
+    420,
+    296
+   ],
+   "flags": {},
+   "order": 27,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "clip",
+     "name": "clip",
+     "type": "CLIP",
+     "link": 133
+    },
+    {
+     "localized_name": "vae",
+     "name": "vae",
+     "shape": 7,
+     "type": "VAE",
+     "link": 134
+    },
+    {
+     "localized_name": "image_0",
+     "name": "images.image_0",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": 128
+    },
+    {
+     "localized_name": "image_1",
+     "name": "images.image_1",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": 129
+    },
+    {
+     "localized_name": "image_2",
+     "name": "images.image_2",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "localized_name": "image_3",
+     "name": "images.image_3",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "localized_name": "image_4",
+     "name": "images.image_4",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "localized_name": "image_5",
+     "name": "images.image_5",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "localized_name": "prompt",
+     "name": "prompt",
+     "type": "STRING",
+     "widget": {
+      "name": "prompt"
+     },
+     "link": 126
+    },
+    {
+     "localized_name": "width",
+     "name": "width",
+     "type": "INT",
+     "widget": {
+      "name": "width"
+     },
+     "link": 131
+    },
+    {
+     "localized_name": "height",
+     "name": "height",
+     "type": "INT",
+     "widget": {
+      "name": "height"
+     },
+     "link": 132
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "positive",
+     "name": "positive",
+     "type": "CONDITIONING",
+     "links": [
+      135,
+      137
+     ]
+    },
+    {
+     "localized_name": "LATENT",
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      139
+     ]
+    }
+   ],
+   "title": "Back view: Image 1 approved front, Image 2 silhouette",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.46.0",
+    "Node name for S&R": "MiniMaxH3ImageConditioning"
+   },
+   "widgets_values": [
+    "",
+    0,
+    0
+   ],
+   "widgets_values_named": {
+    "prompt": "",
+    "width": 0,
+    "height": 0
+   },
+   "color": "#254f27",
+   "bgcolor": "#1c301d"
+  },
+  {
+   "id": 88,
+   "type": "ConditioningZeroOut",
+   "pos": [
+    4840,
+    1310
+   ],
+   "size": [
+    320,
+    120
+   ],
+   "flags": {},
+   "order": 28,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "conditioning",
+     "name": "conditioning",
+     "type": "CONDITIONING",
+     "link": 135
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "CONDITIONING",
+     "name": "CONDITIONING",
+     "type": "CONDITIONING",
+     "links": [
+      138
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.46.0",
+    "Node name for S&R": "ConditioningZeroOut"
+   },
+   "color": "#254f27",
+   "bgcolor": "#1c301d"
+  },
+  {
+   "id": 89,
+   "type": "KSampler",
+   "pos": [
+    4840,
+    1400
+   ],
+   "size": [
+    340,
+    262
+   ],
+   "flags": {},
+   "order": 29,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 136
+    },
+    {
+     "localized_name": "positive",
+     "name": "positive",
+     "type": "CONDITIONING",
+     "link": 137
+    },
+    {
+     "localized_name": "negative",
+     "name": "negative",
+     "type": "CONDITIONING",
+     "link": 138
+    },
+    {
+     "localized_name": "latent_image",
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 139
+    },
+    {
+     "localized_name": "seed",
+     "name": "seed",
+     "type": "INT",
+     "widget": {
+      "name": "seed"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "steps",
+     "name": "steps",
+     "type": "INT",
+     "widget": {
+      "name": "steps"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "cfg",
+     "name": "cfg",
+     "type": "FLOAT",
+     "widget": {
+      "name": "cfg"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sampler_name",
+     "name": "sampler_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "sampler_name"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "scheduler",
+     "name": "scheduler",
+     "type": "COMBO",
+     "widget": {
+      "name": "scheduler"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "denoise",
+     "name": "denoise",
+     "type": "FLOAT",
+     "widget": {
+      "name": "denoise"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "LATENT",
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      140
+     ]
+    }
+   ],
+   "title": "KSampler (6 steps)",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.46.0",
+    "Node name for S&R": "KSampler"
+   },
+   "widgets_values": [
+    1,
+    "randomize",
+    6,
+    1,
+    "euler",
+    "simple",
+    1
+   ],
+   "widgets_values_named": {
+    "seed": 1,
+    "control_after_generate": "randomize",
+    "steps": 6,
+    "cfg": 1,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "denoise": 1
+   },
+   "color": "#254f27",
+   "bgcolor": "#1c301d"
+  },
+  {
+   "id": 90,
+   "type": "VAEDecode",
+   "pos": [
+    4840,
+    1700
+   ],
+   "size": [
+    320,
+    120
+   ],
+   "flags": {},
+   "order": 30,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "samples",
+     "name": "samples",
+     "type": "LATENT",
+     "link": 140
+    },
+    {
+     "localized_name": "vae",
+     "name": "vae",
+     "type": "VAE",
+     "link": 141
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      142,
+      144
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.46.0",
+    "Node name for S&R": "VAEDecode"
+   },
+   "color": "#254f27",
+   "bgcolor": "#1c301d"
   }
  ],
  "links": [
@@ -3579,14 +4266,6 @@
    16,
    1,
    "STRING"
-  ],
-  [
-   16,
-   3,
-   0,
-   23,
-   0,
-   "IMAGE"
   ],
   [
    17,
@@ -4213,26 +4892,10 @@
    "STRING"
   ],
   [
-   95,
-   62,
-   0,
-   63,
-   0,
-   "IMAGE"
-  ],
-  [
    96,
    62,
    0,
    66,
-   0,
-   "IMAGE"
-  ],
-  [
-   97,
-   63,
-   0,
-   64,
    0,
    "IMAGE"
   ],
@@ -4243,14 +4906,6 @@
    64,
    1,
    "STRING"
-  ],
-  [
-   99,
-   63,
-   1,
-   65,
-   0,
-   "IMAGE"
   ],
   [
    100,
@@ -4275,22 +4930,6 @@
    77,
    8,
    "STRING"
-  ],
-  [
-   103,
-   63,
-   0,
-   73,
-   0,
-   "IMAGE"
-  ],
-  [
-   104,
-   63,
-   1,
-   74,
-   0,
-   "IMAGE"
   ],
   [
    105,
@@ -4427,6 +5066,190 @@
    81,
    1,
    "STRING"
+  ],
+  [
+   122,
+   3,
+   0,
+   91,
+   0,
+   "IMAGE"
+  ],
+  [
+   123,
+   91,
+   0,
+   23,
+   0,
+   "IMAGE"
+  ],
+  [
+   124,
+   62,
+   0,
+   64,
+   0,
+   "IMAGE"
+  ],
+  [
+   125,
+   82,
+   0,
+   85,
+   0,
+   "IMAGE"
+  ],
+  [
+   126,
+   83,
+   0,
+   87,
+   8,
+   "STRING"
+  ],
+  [
+   127,
+   62,
+   0,
+   84,
+   0,
+   "IMAGE"
+  ],
+  [
+   128,
+   84,
+   0,
+   87,
+   2,
+   "IMAGE"
+  ],
+  [
+   129,
+   85,
+   0,
+   87,
+   3,
+   "IMAGE"
+  ],
+  [
+   130,
+   85,
+   0,
+   86,
+   0,
+   "IMAGE"
+  ],
+  [
+   131,
+   86,
+   0,
+   87,
+   9,
+   "INT"
+  ],
+  [
+   132,
+   86,
+   1,
+   87,
+   10,
+   "INT"
+  ],
+  [
+   133,
+   21,
+   0,
+   87,
+   0,
+   "CLIP"
+  ],
+  [
+   134,
+   22,
+   0,
+   87,
+   1,
+   "VAE"
+  ],
+  [
+   135,
+   87,
+   0,
+   88,
+   0,
+   "CONDITIONING"
+  ],
+  [
+   136,
+   20,
+   0,
+   89,
+   0,
+   "MODEL"
+  ],
+  [
+   137,
+   87,
+   0,
+   89,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   138,
+   88,
+   0,
+   89,
+   2,
+   "CONDITIONING"
+  ],
+  [
+   139,
+   87,
+   1,
+   89,
+   3,
+   "LATENT"
+  ],
+  [
+   140,
+   89,
+   0,
+   90,
+   0,
+   "LATENT"
+  ],
+  [
+   141,
+   22,
+   0,
+   90,
+   1,
+   "VAE"
+  ],
+  [
+   142,
+   90,
+   0,
+   65,
+   0,
+   "IMAGE"
+  ],
+  [
+   143,
+   62,
+   0,
+   73,
+   0,
+   "IMAGE"
+  ],
+  [
+   144,
+   90,
+   0,
+   74,
+   0,
+   "IMAGE"
   ]
  ],
  "groups": [
@@ -4484,7 +5307,7 @@
   },
   {
    "id": 5,
-   "title": "5 · Best one -> outputs (output/DEOS/<ID>_...)",
+   "title": "5 · Best front -> <ID>_front.png",
    "bounding": [
     4000,
     -60,
@@ -4497,7 +5320,20 @@
   },
   {
    "id": 6,
-   "title": "6 · Left view (from the approved front + back) -> <ID>_left.png",
+   "title": "7 · Left view (approved front + generated back) -> <ID>_left.png",
+   "bounding": [
+    4000,
+    2200,
+    1500,
+    1100
+   ],
+   "color": "#3f789e",
+   "font_size": 24,
+   "flags": {}
+  },
+  {
+   "id": 7,
+   "title": "6 · Back view (from the approved front) -> <ID>_back.png",
    "bounding": [
     4000,
     900,

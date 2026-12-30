@@ -458,6 +458,11 @@ class DEOSFreeVRAM:
         return (image_1, image_2, image_3, image_4)
 
 
+def _front_of(a):
+    """Front view of a candidate: the left half of a front|back sheet (width >= 1.6 x height), or the whole image when it is a front view only."""
+    return a[:, : a.shape[1] // 2] if a.shape[1] >= 1.6 * a.shape[0] else a
+
+
 class DEOSCompareGrid:
     """The fronts of the candidates side by side with big numbers + the comparison prompt, for one vision-model call."""
 
@@ -483,7 +488,7 @@ class DEOSCompareGrid:
         tiles = []
         for i in range(1, n + 1):
             a = kw[f"image_{i}"][0].cpu().numpy()
-            front = (a[:, : a.shape[1] // 2].clip(0, 1) * 255).round().astype(np.uint8)
+            front = (_front_of(a).clip(0, 1) * 255).round().astype(np.uint8)
             im = Image.fromarray(front).convert("RGB")
             im = im.resize((768, round(768 * im.height / im.width)), Image.LANCZOS)
             dr = ImageDraw.Draw(im)
@@ -573,7 +578,7 @@ class DEOSPickBest:
                 if r is best:
                     continue
                 img = kw[f"image_{r['i']}"][0].cpu().numpy()
-                front = img[:, : img.shape[1] // 2]
+                front = _front_of(img)
                 name = f"{cid}_rejected_{r['i']}_front.png"
                 Image.fromarray((front.clip(0, 1) * 255).round().astype(np.uint8)).save(d / name, compress_level=4)
                 ui.append({"filename": name, "subfolder": sub, "type": "output"})
