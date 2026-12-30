@@ -390,9 +390,11 @@ class DEOSLowPoly:
         import lowpoly
         V, F = _arrays(mesh)
         t = time.time()
-        out = getattr(lowpoly, engine)(V, F, _tmp("deos_lowpoly_"), int(faces), int(uv_margin))
+        low = getattr(lowpoly, engine)(V, F, _tmp("deos_lowpoly_"), int(faces))
         print(f"[DEOS] low poly ({engine}): {len(F)} -> {faces} faces in {time.time() - t:.1f}s", flush=True)
-        return (_file3d(out),)
+        # UVs: Blender's Smart UV Project, the same step (and weld) the pipeline used before
+        clean = DEOSBlenderClean().run(_file3d(low), uv_margin)[0]
+        return DEOSWeldGLB().run(clean)
 
 
 class DEOSWeldGLB:

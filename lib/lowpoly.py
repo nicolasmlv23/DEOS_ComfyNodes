@@ -1,13 +1,11 @@
-"""High mesh -> closed low poly with UVs, without Blender.
-sculta: github.com/wrong-nebula/sculta (MIT), a single CPU binary. hybrid: fast-simplification, then sculta. fast: fast-simplification + xatlas."""
+"""High mesh -> closed low poly (no UVs: DEOSLowPoly then unwraps it with Blender's Smart UV Project).
+sculta: github.com/wrong-nebula/sculta (MIT), a single CPU binary. hybrid: fast-simplification, then sculta. fast: fast-simplification only."""
 from __future__ import annotations
 
 import hashlib
-import json
 import os
 import platform
 import shutil
-import struct
 import subprocess
 import tarfile
 import urllib.request
@@ -47,18 +45,11 @@ def sculta_bin() -> str:
     return str(exe)
 
 
-def _has_uv(glb: Path) -> bool:
-    b = glb.read_bytes()
-    j = json.loads(b[20:20 + struct.unpack("<I", b[12:16])[0]])
-    return all("TEXCOORD_0" in p["attributes"] for m in j["meshes"] for p in m["primitives"])
-
-
-def sculta(V, F, tmp: Path, faces: int, margin_px: int) -> Path:
+def sculta(V, F, tmp: Path, faces: int) -> Path:
     import trimesh
     trimesh.Trimesh(V, F, process=False).export(tmp / "high.glb")
-    margin = margin_px / 4096
     (tmp / "low.sc").write_text(
-        f'm = import("high.glb") | repair(fill_holes=true, fix_winding=true) | decimate(faces={int(faces)}) | unwrap(margin={margin:.6f})\n',
+        f'm = import("high.glb") | repair(fill_holes=true, fix_winding=true) | decimate(faces={int(faces)})\n',
         encoding="utf-8")
     env = {**os.environ, "SCULTA_MAX_FACES": "30000000", "SCULTA_MAX_IMPORT_BYTES": "3000000000"}
     r = subprocess.run([sculta_bin(), "eval", "--no-strict", "--allow-import-dir", ".", "-o", "low.glb", "low.sc"],
@@ -67,36 +58,24 @@ def sculta(V, F, tmp: Path, faces: int, margin_px: int) -> Path:
     out = tmp / "low.glb"
     if r.returncode or not out.is_file():
         raise RuntimeError(f"Sculta failed: {(r.stderr or r.stdout)[-1500:]}")
-    if not _has_uv(out):
-        raise RuntimeError("Sculta made a mesh without UVs")
     return out
 
 
-def fast(V, F, tmp: Path, faces: int, margin_px: int) -> Path:
+def fast(V, F, tmp: Path, faces: int) -> Path:
     import fast_simplification
     import numpy as np
     import trimesh
-    import xatlas
     m = trimesh.Trimesh(V, F, process=True)
     v, f = m.vertices.astype(np.float32), m.faces
     if len(f) > faces:
         v, f = fast_simplification.simplify(v, f, target_reduction=1 - faces / len(f))
-    n = trimesh.Trimesh(v, f, process=True)
-    atlas = xatlas.Atlas()
-    atlas.add_mesh(n.vertices, n.faces, n.vertex_normals)
-    pack = xatlas.PackOptions()
-    pack.padding, pack.resolution = int(margin_px), 4096
-    atlas.generate(pack_options=pack)
-    vmap, idx, uv = atlas[0]
     out = tmp / "low.glb"
-    mat = trimesh.visual.material.PBRMaterial()
-    trimesh.Trimesh(n.vertices[vmap], idx, vertex_normals=n.vertex_normals[vmap], process=False,
-                    visual=trimesh.visual.TextureVisuals(uv=uv, material=mat)).export(out, include_normals=True)
+    trimesh.Trimesh(v, f, process=True).export(out)
     return out
 
 
-def hybrid(V, F, tmp: Path, faces: int, margin_px: int, pre: int = 300000) -> Path:
-    """fast-simplification takes the heavy mesh down to 'pre' faces, then Sculta repairs, finishes the decimation and unwraps."""
+def hybrid(V, F, tmp: Path, faces: int, pre: int = 300000) -> Path:
+    """fast-simplification takes the heavy mesh down to 'pre' faces, then Sculta repairs, finishes the decimation."""
     import fast_simplification
     import numpy as np
     import trimesh
@@ -105,4 +84,4 @@ def hybrid(V, F, tmp: Path, faces: int, margin_px: int, pre: int = 300000) -> Pa
     pre = max(pre, faces * 4)
     if len(f) > pre:
         v, f = fast_simplification.simplify(v.astype(np.float32), f, target_reduction=1 - pre / len(f))
-    return sculta(v, f, tmp, faces, margin_px)
+    return sculta(v, f, tmp, faces)
