@@ -2,3 +2,6 @@ numpy
 scipy
 scikit-image
 uv
+trimesh
+fast-simplification
+xatlas

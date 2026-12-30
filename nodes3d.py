@@ -354,6 +354,47 @@ class DEOSBlenderClean:
         return (_file3d(dst),)
 
 
+PRESETS = {  # steps, Hunyuan latent, octree, clean, remesh. High = the settings the pack always used
+    "High": (50, 3072, 384, "768", 1024),
+    "Medium": (30, 3072, 256, "512", 768),
+    "Low": (20, 2048, 192, "512", 512),
+}
+
+
+class DEOSQuality:
+    @classmethod
+    def INPUT_TYPES(cls):
+        return {"required": {"preset": (list(PRESETS), {"default": "High"})}}
+    RETURN_TYPES = ("INT", "INT", "INT", ["512", "768", "1024"], "INT")
+    RETURN_NAMES = ("steps", "latent", "octree", "clean", "remesh")
+    FUNCTION = "run"
+    CATEGORY = "DEOS"
+
+    def run(self, preset):
+        return PRESETS[preset]
+
+
+class DEOSLowPoly:
+    @classmethod
+    def INPUT_TYPES(cls):
+        return {"required": {"mesh": ("MESH",), "engine": (["sculta", "fast"], {"default": "sculta"}),
+                             "faces": ("INT", {"default": 30000, "min": 500, "max": 1000000}), "uv_margin": ("INT", {"default": 4, "min": 0, "max": 64})}}
+    RETURN_TYPES = ("FILE_3D",)
+    RETURN_NAMES = ("model_3d",)
+    FUNCTION = "run"
+    CATEGORY = "DEOS"
+
+    def run(self, mesh, engine, faces, uv_margin):
+        import time
+        sys.path.insert(0, str(LIB)) if str(LIB) not in sys.path else None
+        import lowpoly
+        V, F = _arrays(mesh)
+        t = time.time()
+        out = getattr(lowpoly, engine)(V, F, _tmp("deos_lowpoly_"), int(faces), int(uv_margin))
+        print(f"[DEOS] low poly ({engine}): {len(F)} -> {faces} faces in {time.time() - t:.1f}s", flush=True)
+        return (_file3d(out),)
+
+
 class DEOSWeldGLB:
     @classmethod
     def INPUT_TYPES(cls):
@@ -422,7 +463,7 @@ class DEOSRigFit:
     @classmethod
     def INPUT_TYPES(cls):
         return {"required": {"model_3d": (F3D,), "base_rig": ("STRING", {"default": "DEOS_BaseRig_Gen3.blend", "tooltip": "In ComfyUI's input folder (or an absolute path)"}),
-                             "weights": (["transfer", "voxel", "auto"], {"default": "transfer", "tooltip": "transfer: from the base body. voxel: voxel heat diffusion (built in). auto: Blender's Automatic Weights"}),
+                             "weights": (["transfer", "voxel", "auto"], {"default": "voxel", "tooltip": "transfer: from the base body. voxel: voxel heat diffusion (built in). auto: Blender's Automatic Weights"}),
                              "scale_by": (["width", "height"], {"default": "width"}), "move_bones": ("BOOLEAN", {"default": False}),
                              "align": ("BOOLEAN", {"default": True}), "iterations": ("INT", {"default": 4, "min": 1, "max": 12}),
                              "smooth": ("INT", {"default": 12, "min": 0, "max": 60}), "max_influence": ("INT", {"default": 4, "min": 1, "max": 8})}}
@@ -474,5 +515,6 @@ class DEOSSaveFile3D:
 
 NODES3D = {"DEOSBlender": DEOSBlender, "DEOSLoadConcept": DEOSLoadConcept, "DEOSSplitGrid": DEOSSplitGrid, "DEOSAlignViews": DEOSAlignViews, "DEOSCleanHigh": DEOSCleanHigh,
            "DEOSNormalizeMesh": DEOSNormalizeMesh, "DEOSBlenderClean": DEOSBlenderClean, "DEOSWeldGLB": DEOSWeldGLB, "DEOSMetalRough": DEOSMetalRough,
-           "DEOSSoftenAO": DEOSSoftenAO, "DEOSRigFit": DEOSRigFit, "DEOSSaveFile3D": DEOSSaveFile3D}
+           "DEOSSoftenAO": DEOSSoftenAO, "DEOSRigFit": DEOSRigFit, "DEOSSaveFile3D": DEOSSaveFile3D,
+           "DEOSQuality": DEOSQuality, "DEOSLowPoly": DEOSLowPoly}
 NAMES3D = {k: "DEOS " + re.sub(r"(?<!^)(?=[A-Z])", " ", k[4:]).replace("G L B", "GLB").replace("A O", "AO").replace("File3 D", "File 3D") for k in NODES3D}
