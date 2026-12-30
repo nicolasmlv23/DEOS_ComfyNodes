@@ -377,7 +377,7 @@ class DEOSQuality:
 class DEOSLowPoly:
     @classmethod
     def INPUT_TYPES(cls):
-        return {"required": {"mesh": ("MESH",), "engine": (["sculta", "fast"], {"default": "sculta"}),
+        return {"required": {"mesh": ("MESH",), "engine": (["hybrid", "sculta", "fast"], {"default": "hybrid"}),
                              "faces": ("INT", {"default": 30000, "min": 500, "max": 1000000}), "uv_margin": ("INT", {"default": 4, "min": 0, "max": 64})}}
     RETURN_TYPES = ("FILE_3D",)
     RETURN_NAMES = ("model_3d",)

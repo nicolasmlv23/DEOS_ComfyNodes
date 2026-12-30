@@ -1,5 +1,5 @@
 """High mesh -> closed low poly with UVs, without Blender.
-sculta: github.com/wrong-nebula/sculta (MIT), a single CPU binary. fast: fast-simplification + xatlas."""
+sculta: github.com/wrong-nebula/sculta (MIT), a single CPU binary. hybrid: fast-simplification, then sculta. fast: fast-simplification + xatlas."""
 from __future__ import annotations
 
 import hashlib
@@ -93,3 +93,16 @@ def fast(V, F, tmp: Path, faces: int, margin_px: int) -> Path:
     trimesh.Trimesh(n.vertices[vmap], idx, vertex_normals=n.vertex_normals[vmap], process=False,
                     visual=trimesh.visual.TextureVisuals(uv=uv, material=mat)).export(out, include_normals=True)
     return out
+
+
+def hybrid(V, F, tmp: Path, faces: int, margin_px: int, pre: int = 300000) -> Path:
+    """fast-simplification takes the heavy mesh down to 'pre' faces, then Sculta repairs, finishes the decimation and unwraps."""
+    import fast_simplification
+    import numpy as np
+    import trimesh
+    m = trimesh.Trimesh(V, F, process=True)
+    v, f = m.vertices, m.faces
+    pre = max(pre, faces * 4)
+    if len(f) > pre:
+        v, f = fast_simplification.simplify(v.astype(np.float32), f, target_reduction=1 - pre / len(f))
+    return sculta(v, f, tmp, faces, margin_px)
