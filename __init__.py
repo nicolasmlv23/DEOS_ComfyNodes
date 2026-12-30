@@ -66,6 +66,14 @@ def hits(text: str, banned: list[str]) -> list[str]:
     return [b for b in banned if re.search(r"(?<![a-záéíóúñ])" + re.escape(b) + r"(?![a-záéíóúñ])", t)]
 
 
+def _strip_tail(t: str) -> str:
+    """The game body has no tail: drop every mention of one ("stripes along the legs and tail base"), keep "No tail"."""
+    t = re.sub(r"\s*(?:,|;|\band\b)\s*(?:the\s+|a\s+|his\s+|her\s+|its\s+)?(?:[a-z-]+\s+){0,2}tails?(?:\s+(?:base|tip|stripes|rings|fur))?\b(?!\s+(?:is|are)\b)", "", t, flags=re.I)
+    sents = re.split(r"(?<=[.!?])\s+", t)
+    ok = lambda x: not re.search(r"\btails?\b", x, re.I) or re.search(r"\b(?:no|without)\s+(?:a\s+)?tails?\b", x, re.I)
+    return " ".join(x for x in sents if x and ok(x)).strip()
+
+
 def clean_answer(text: str, banned: list[str], limit: int = 1400) -> str:
     """The LLM answer -> one clean paragraph: no reasoning block, no title, no quotes / markdown, no sentence with a banned word."""
     t = re.sub(r"<think>.*?</think>", " ", str(text or ""), flags=re.S | re.I)
@@ -76,6 +84,7 @@ def clean_answer(text: str, banned: list[str], limit: int = 1400) -> str:
     sents = re.split(r"(?<=[.!?])\s+", t)
     keep = [s for s in sents if s and not hits(s, banned)]
     t = " ".join(keep).strip()
+    t = _strip_tail(t)
     if len(t) > limit:
         cut = t[:limit]
         t = cut[: cut.rfind(".") + 1] if "." in cut else cut

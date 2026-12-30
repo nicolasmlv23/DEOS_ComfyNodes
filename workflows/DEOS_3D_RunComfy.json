@@ -225,7 +225,7 @@
     "image"
    ],
    "widgets_values_named": {
-    "image": "char_0001_front.png",
+    "image": "DEOS_example_front.png",
     "upload": "image"
    },
    "color": "#2a4a6b",
@@ -292,7 +292,7 @@
     "image"
    ],
    "widgets_values_named": {
-    "image": "char_0001_back.png",
+    "image": "DEOS_example_back.png",
     "upload": "image"
    },
    "color": "#2a4a6b",
@@ -4887,13 +4887,13 @@
     "view_count": 12,
     "seed": 1,
     "control_after_generate": "randomize",
-    "steps": 25,
+    "steps": 20,
     "guidance": 4,
     "denoise": 1,
     "sparse_retention": 0.2,
     "extra_angle_mode": "guided",
     "extra_denoise": 0.35,
-    "extra_steps": 25,
+    "extra_steps": 20,
     "tiled_decode": true
    },
    "color": "#6b5a2a",
@@ -5144,7 +5144,7 @@
     "view_count": 6,
     "seed": 1,
     "control_after_generate": "randomize",
-    "steps": 25,
+    "steps": 20,
     "guidance": 4,
     "denoise": 1,
     "sparse_retention": 0.2,
@@ -6447,7 +6447,7 @@
    ],
    "widgets_values_named": {
     "base_rig": "DEOS_BaseRig_Gen3.blend",
-    "weights": "transfer",
+    "weights": "voxel",
     "scale_by": "width",
     "move_bones": false,
     "align": true,

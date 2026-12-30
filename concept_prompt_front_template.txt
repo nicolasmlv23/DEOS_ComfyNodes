@@ -25,6 +25,8 @@ Ears: an animal character always has the ears of its species, clearly visible, a
 
 Materials: every part has only the material the CHARACTER DESCRIPTION gives it. The back and sides of each part continue the same material as its front. Never add a texture, pattern or material that the description does not mention, and ignore any texture of the neutral base body of Image 1.
 
+No tail: the character has NO tail at all: nothing hangs, curls or sticks out behind the legs, the back or the hips, and an animal character has no tail either.
+
 Style: adorable, appealing character, Pixar-style 3D render, premium animated feature film quality, fine detail, soft studio three-point lighting with a gentle rim light, physically based materials, clean plain surfaces, soft ambient occlusion in creases, smooth anti-aliased edges, plain light grey background, evenly lit, one full-body front view, no cast shadows, no text, no watermark.
 
 CHARACTER DESCRIPTION: {CHARACTER_DESCRIPTION}
