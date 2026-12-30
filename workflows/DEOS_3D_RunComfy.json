@@ -1,8 +1,8 @@
 {
  "id": "00000000-0000-4000-8000-000000000000",
  "revision": 0,
- "last_node_id": 110,
- "last_link_id": 181,
+ "last_node_id": 112,
+ "last_link_id": 187,
  "nodes": [
   {
    "id": 1,
@@ -44,7 +44,7 @@
      ]
     }
    ],
-   "title": "INPUT · Character ID",
+   "title": "INPUT \u00b7 Character ID",
    "properties": {
     "cnr_id": "comfyui-workflow-encrypt",
     "ver": "1.0.0",
@@ -115,7 +115,8 @@
       163,
       166,
       169,
-      170
+      170,
+      182
      ]
     },
     {
@@ -124,16 +125,15 @@
      "type": "IMAGE",
      "links": [
       165,
-      168
+      168,
+      183
      ]
     },
     {
      "localized_name": "front_back",
      "name": "front_back",
      "type": "IMAGE",
-     "links": [
-      4
-     ]
+     "links": []
     }
    ],
    "title": "Concept: the two uploaded pictures",
@@ -191,8 +191,7 @@
      "name": "IMAGE",
      "type": "IMAGE",
      "links": [
-      5,
-      10
+      5
      ]
     },
     {
@@ -202,7 +201,7 @@
      "links": []
     }
    ],
-   "title": "INPUT · Left view base body (Gen3)",
+   "title": "INPUT \u00b7 Left view base body (Gen3)",
    "properties": {
     "cnr_id": "comfy-core",
     "ver": "0.46.0",
@@ -263,7 +262,7 @@
      ]
     }
    ],
-   "title": "INPUT · Left view prompt",
+   "title": "INPUT \u00b7 Left view prompt",
    "properties": {
     "cnr_id": "comfyui-workflow-encrypt",
     "ver": "1.0.0",
@@ -271,7 +270,7 @@
    },
    "widgets_values": [
     "sheet prompt",
-    "Image 1 is the character concept in two views side by side: its FRONT on the left half and its BACK on the right half (one character, not two). Image 2 is the LEFT SIDE view of a neutral base body: a strict profile facing the left of the image. Draw the character of Image 1 on the base body of Image 2, as ONE single image of ONE character, in exactly that left side profile. No other views, no grid, no front or back view.\n\nImage 2 gives only the pose, proportions, camera angle and framing: keep the same canvas size, the same position and scale, and the head top, shoulders, waist and feet at the same heights. Image 1 is the sole authority for the design: shapes, colours, materials, clothing, accessories and hair, with the depth of each part inferred from its front and back views. Never add, invent or remove anything. Headwear, braids, coat tails and pouches sit where the front and back views place them.\n\nProfile: only the near side is visible: one eye, one ear, one arm. The arm stays straight out towards the camera, the hand exactly in front of the shoulder, never swung forward or backward, with the same number of fingers and the same material as in Image 1. Legs and feet exactly as in Image 2, boots and trousers drawn around them.\n\nStyle: the style of Image 1, plain light grey background, evenly lit, full body, no cast shadows."
+    "Output exactly ONE image showing ONE single character in a strict LEFT side profile, centered, on a plain light grey background. The image contains a single figure only: never a front view, never a back view, never two figures, no grid, no sheet layout.\n\nImage 1 is the FRONT view of the character design. Image 2 is the BACK view of the same character. Use them ONLY as design references. Image 3 is the LEFT SIDE view of a neutral base body: a strict profile facing the left of the image. Draw the character of Images 1 and 2 on the base body of Image 3. Image 3 gives only the pose, proportions, camera angle and framing: keep the same canvas size, the same position and scale, and the head top, shoulders, waist and feet at the same heights. Images 1 and 2 are the sole authority for the design: shapes, colours, materials, clothing, accessories and hair, with the depth of each part inferred from the front and back views. Never add, invent or remove anything.\n\nProfile: only the near side is visible: one eye, one ear, one arm. The arm stays straight out towards the camera, the hand exactly in front of the shoulder, never swung forward or backward, with the same number of fingers and the same material as in the references. Legs and feet exactly as in Image 3, boots and trousers drawn around them.\n\nStyle: the style of Images 1 and 2, plain light grey background, evenly lit, full body, no cast shadows."
    ],
    "widgets_values_named": {
     "kind": "sheet prompt",
@@ -330,7 +329,7 @@
      "links": []
     }
    ],
-   "title": "INPUT · Front concept (upload yours)",
+   "title": "INPUT \u00b7 Front concept (upload yours)",
    "properties": {
     "cnr_id": "comfy-core",
     "ver": "0.46.0",
@@ -397,7 +396,7 @@
      "links": []
     }
    ],
-   "title": "INPUT · Back concept (upload yours)",
+   "title": "INPUT \u00b7 Back concept (upload yours)",
    "properties": {
     "cnr_id": "comfy-core",
     "ver": "0.46.0",
@@ -618,7 +617,7 @@
      "localized_name": "image",
      "name": "image",
      "type": "IMAGE",
-     "link": 4
+     "link": 182
     },
     {
      "localized_name": "upscale_method",
@@ -658,7 +657,7 @@
      ]
     }
    ],
-   "title": "Concept at 2 MP (Image 1)",
+   "title": "Front concept (Image 1)",
    "properties": {
     "cnr_id": "comfy-core",
     "ver": "0.46.0",
@@ -666,7 +665,7 @@
    },
    "widgets_values": [
     "lanczos",
-    2,
+    1,
     32
    ],
    "widgets_values_named": {
@@ -732,7 +731,8 @@
      "name": "IMAGE",
      "type": "IMAGE",
      "links": [
-      6
+      6,
+      185
      ]
     }
    ],
@@ -849,14 +849,14 @@
      "name": "images.image_1",
      "shape": 7,
      "type": "IMAGE",
-     "link": 10
+     "link": 184
     },
     {
      "localized_name": "image_2",
      "name": "images.image_2",
      "shape": 7,
      "type": "IMAGE",
-     "link": null
+     "link": 185
     },
     {
      "localized_name": "image_3",
@@ -1218,7 +1218,7 @@
      "links": []
     }
    ],
-   "title": "OUTPUT · <ID>_sheet.png",
+   "title": "OUTPUT \u00b7 <ID>_sheet.png",
    "properties": {
     "cnr_id": "comfyui-workflow-encrypt",
     "ver": "1.0.0",
@@ -2497,7 +2497,8 @@
      "name": "MESH",
      "type": "MESH",
      "links": [
-      63
+      63,
+      186
      ]
     }
    ],
@@ -4068,7 +4069,7 @@
      "name": "MESH",
      "type": "MESH",
      "links": [
-      88
+      187
      ]
     }
    ],
@@ -4255,7 +4256,7 @@
      "links": []
     }
    ],
-   "title": "OUTPUT · <ID>_high.glb",
+   "title": "OUTPUT \u00b7 <ID>_high.glb",
    "properties": {
     "cnr_id": "comfyui-workflow-encrypt",
     "ver": "1.0.0",
@@ -4653,7 +4654,7 @@
      "links": []
     }
    ],
-   "title": "OUTPUT · <ID>_low.glb",
+   "title": "OUTPUT \u00b7 <ID>_low.glb",
    "properties": {
     "cnr_id": "comfyui-workflow-encrypt",
     "ver": "1.0.0",
@@ -5790,7 +5791,7 @@
      ]
     }
    ],
-   "title": "Albedo views (12, 25 steps, 45° pass 0.35)",
+   "title": "Albedo views (12, 25 steps, 45\u00b0 pass 0.35)",
    "properties": {
     "aux_id": "Mstafa-awad/UltraTex-ComfyUI-nodes",
     "ver": "4dea3ff0c61e0ec0aa82808ffe2299f14089db92",
@@ -5805,13 +5806,13 @@
     12,
     1,
     "randomize",
-    25,
+    20,
     4,
     1,
     0.2,
     "guided",
     0.35,
-    25,
+    20,
     true
    ],
    "widgets_values_named": {
@@ -6062,7 +6063,7 @@
     6,
     1,
     "randomize",
-    25,
+    20,
     4,
     1,
     0.2,
@@ -7244,7 +7245,7 @@
      "links": []
     }
    ],
-   "title": "OUTPUT · <ID>_textured.glb",
+   "title": "OUTPUT \u00b7 <ID>_textured.glb",
    "properties": {
     "cnr_id": "comfyui-workflow-encrypt",
     "ver": "1.0.0",
@@ -7365,7 +7366,7 @@
      ]
     }
    ],
-   "title": "Rig: base rig (fit) · weights transfer or voxel",
+   "title": "Rig: base rig (fit) \u00b7 weights transfer or voxel",
    "properties": {
     "cnr_id": "comfyui-workflow-encrypt",
     "ver": "1.0.0",
@@ -7448,7 +7449,7 @@
      "links": []
     }
    ],
-   "title": "OUTPUT · <ID>_rigged.glb (for Unreal)",
+   "title": "OUTPUT \u00b7 <ID>_rigged.glb (for Unreal)",
    "properties": {
     "cnr_id": "comfyui-workflow-encrypt",
     "ver": "1.0.0",
@@ -7585,7 +7586,7 @@
   {
    "id": 109,
    "type": "DEOSQuality",
-   "title": "INPUT · Quality (Low / Medium / High)",
+   "title": "INPUT \u00b7 Quality (Low / Medium / High)",
    "pos": [
     0,
     -220
@@ -7642,7 +7643,7 @@
     "Node name for S&R": "DEOSQuality"
    },
    "widgets_values": [
-    "High"
+    "Medium"
    ]
   },
   {
@@ -7685,6 +7686,143 @@
     30000,
     4
    ]
+  },
+  {
+   "id": 111,
+   "type": "ImageScaleToTotalPixels",
+   "pos": [
+    480,
+    250
+   ],
+   "size": [
+    320,
+    120
+   ],
+   "flags": {},
+   "order": 27,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "image",
+     "name": "image",
+     "type": "IMAGE",
+     "link": 183
+    },
+    {
+     "localized_name": "upscale_method",
+     "name": "upscale_method",
+     "type": "COMBO",
+     "widget": {
+      "name": "upscale_method"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "megapixels",
+     "name": "megapixels",
+     "type": "FLOAT",
+     "widget": {
+      "name": "megapixels"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "resolution_steps",
+     "name": "resolution_steps",
+     "type": "INT",
+     "widget": {
+      "name": "resolution_steps"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      184
+     ]
+    }
+   ],
+   "title": "Back concept (Image 2)",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.46.0",
+    "Node name for S&R": "ImageScaleToTotalPixels"
+   },
+   "widgets_values": [
+    "lanczos",
+    1,
+    32
+   ],
+   "widgets_values_named": {
+    "upscale_method": "lanczos",
+    "megapixels": 2,
+    "resolution_steps": 32
+   },
+   "color": "#254f27",
+   "bgcolor": "#1c301d"
+  },
+  {
+   "id": 112,
+   "type": "ComfySwitchNode",
+   "pos": [
+    3290,
+    310
+   ],
+   "size": [
+    270,
+    78
+   ],
+   "flags": {},
+   "order": 60,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "switch",
+     "name": "switch",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "switch"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "on_false",
+     "name": "on_false",
+     "shape": 7,
+     "type": "MESH",
+     "link": 186
+    },
+    {
+     "localized_name": "on_true",
+     "name": "on_true",
+     "shape": 7,
+     "type": "MESH",
+     "link": 187
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "output",
+     "name": "output",
+     "type": "MESH",
+     "links": [
+      88
+     ]
+    }
+   ],
+   "title": "SWITCH \u00b7 Refine Hi3D (true = refine, false = skip)",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.50.0",
+    "Node name for S&R": "ComfySwitchNode"
+   },
+   "widgets_values": [
+    false
+   ]
   }
  ],
  "links": [
@@ -7710,14 +7848,6 @@
    0,
    2,
    2,
-   "IMAGE"
-  ],
-  [
-   4,
-   2,
-   2,
-   13,
-   0,
    "IMAGE"
   ],
   [
@@ -8231,14 +8361,6 @@
    58,
    0,
    "*"
-  ],
-  [
-   88,
-   58,
-   0,
-   59,
-   0,
-   "MESH"
   ],
   [
    89,
@@ -8793,14 +8915,6 @@
    "IMAGE"
   ],
   [
-   10,
-   3,
-   0,
-   16,
-   3,
-   "IMAGE"
-  ],
-  [
    11,
    4,
    0,
@@ -8975,12 +9089,68 @@
    73,
    0,
    "*"
+  ],
+  [
+   182,
+   2,
+   0,
+   13,
+   0,
+   "IMAGE"
+  ],
+  [
+   183,
+   2,
+   1,
+   111,
+   0,
+   "IMAGE"
+  ],
+  [
+   184,
+   111,
+   0,
+   16,
+   3,
+   "IMAGE"
+  ],
+  [
+   185,
+   14,
+   0,
+   16,
+   4,
+   "IMAGE"
+  ],
+  [
+   187,
+   58,
+   0,
+   112,
+   2,
+   "MESH"
+  ],
+  [
+   186,
+   39,
+   0,
+   112,
+   1,
+   "MESH"
+  ],
+  [
+   88,
+   112,
+   0,
+   59,
+   0,
+   "MESH"
   ]
  ],
  "groups": [
   {
    "id": 1,
-   "title": "1 · Inputs",
+   "title": "1 \u00b7 Inputs",
    "bounding": [
     -20,
     -60,
@@ -8992,7 +9162,7 @@
   },
   {
    "id": 2,
-   "title": "2 · Model Sheet (MiniMax H3 Image, left view only)",
+   "title": "2 \u00b7 Model Sheet (MiniMax H3 Image, left view only)",
    "bounding": [
     460,
     -60,
@@ -9004,7 +9174,7 @@
   },
   {
    "id": 3,
-   "title": "3 · High poly: Hunyuan3D 2 (front, left, back) · Clean 768 · width 1 m",
+   "title": "3 \u00b7 High poly: Hunyuan3D 2 (front, left, back) \u00b7 Clean 768 \u00b7 width 1 m",
    "bounding": [
     1280,
     -60,
@@ -9016,7 +9186,7 @@
   },
   {
    "id": 4,
-   "title": "4 · Refine: Hi3D 1024 (front view) · Clean 768",
+   "title": "4 \u00b7 Refine: Hi3D 1024 (front view) \u00b7 Clean 768",
    "bounding": [
     2480,
     -60,
@@ -9028,7 +9198,7 @@
   },
   {
    "id": 5,
-   "title": "5 · Low poly: Sculta 30k + UV",
+   "title": "5 \u00b7 Low poly: Sculta 30k + UV",
    "bounding": [
     4040,
     -60,
@@ -9040,7 +9210,7 @@
   },
   {
    "id": 6,
-   "title": "6 · Texture: UltraTex 4096",
+   "title": "6 \u00b7 Texture: UltraTex 4096",
    "bounding": [
     5160,
     -60,
@@ -9052,7 +9222,7 @@
   },
   {
    "id": 7,
-   "title": "7 · Normal map + AO from the high poly",
+   "title": "7 \u00b7 Normal map + AO from the high poly",
    "bounding": [
     6680,
     -60,
@@ -9064,7 +9234,7 @@
   },
   {
    "id": 8,
-   "title": "8 · Rigging (base rig Gen3) → <ID>_rigged.glb",
+   "title": "8 \u00b7 Rigging (base rig Gen3) \u2192 <ID>_rigged.glb",
    "bounding": [
     7440,
     -60,
