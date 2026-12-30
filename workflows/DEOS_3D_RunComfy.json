@@ -44,7 +44,7 @@
      ]
     }
    ],
-   "title": "INPUT \u00b7 Character ID",
+   "title": "INPUT · Character ID",
    "properties": {
     "cnr_id": "comfyui-workflow-encrypt",
     "ver": "1.0.0",
@@ -201,14 +201,14 @@
      "links": []
     }
    ],
-   "title": "INPUT \u00b7 Left view base body (Gen3)",
+   "title": "INPUT · Left view base body (Gen3)",
    "properties": {
     "cnr_id": "comfy-core",
     "ver": "0.46.0",
     "Node name for S&R": "LoadImage"
    },
    "widgets_values": [
-    "DEOS_leftview_gen3.png",
+    "DEOS_leftview_silhouette.png",
     "image"
    ],
    "widgets_values_named": {
@@ -262,7 +262,7 @@
      ]
     }
    ],
-   "title": "INPUT \u00b7 Left view prompt",
+   "title": "INPUT · Left view prompt",
    "properties": {
     "cnr_id": "comfyui-workflow-encrypt",
     "ver": "1.0.0",
@@ -270,7 +270,7 @@
    },
    "widgets_values": [
     "sheet prompt",
-    "Output exactly ONE image showing ONE single character in a strict LEFT side profile, centered, on a plain light grey background. The image contains a single figure only: never a front view, never a back view, never two figures, no grid, no sheet layout.\n\nImage 1 is the FRONT view of the character design. Image 2 is the BACK view of the same character. Use them ONLY as design references. Image 3 is the LEFT SIDE view of a neutral base body: a strict profile facing the left of the image. Draw the character of Images 1 and 2 on the base body of Image 3. Image 3 gives only the pose, proportions, camera angle and framing: keep the same canvas size, the same position and scale, and the head top, shoulders, waist and feet at the same heights. Images 1 and 2 are the sole authority for the design: shapes, colours, materials, clothing, accessories and hair, with the depth of each part inferred from the front and back views. Never add, invent or remove anything.\n\nProfile: only the near side is visible: one eye, one ear, one arm. The arm stays straight out towards the camera, the hand exactly in front of the shoulder, never swung forward or backward, with the same number of fingers and the same material as in the references. Legs and feet exactly as in Image 3, boots and trousers drawn around them.\n\nStyle: the style of Images 1 and 2, plain light grey background, evenly lit, full body, no cast shadows."
+    "Output exactly ONE image showing ONE single character in a strict LEFT side profile, centered, on a plain light grey background. The image contains a single figure only: never a front view, never a back view, never two figures, no grid, no sheet layout.\n\nImage 1 is the FRONT view of the character design. Image 2 is the BACK view of the same character. Use them ONLY as design references. Image 3 is the LEFT SIDE view of a neutral base body: a strict profile facing the left of the image. Draw the character of Images 1 and 2 on the base body of Image 3. Image 3 gives only the pose, proportions, camera angle and framing: keep the same canvas size, the same position and scale, and the head top, shoulders, waist and feet at the same heights. Images 1 and 2 are the sole authority for the design: shapes, colours, materials, clothing, accessories and hair, with the depth of each part inferred from the front and back views. Never add, invent or remove anything.\n\nProfile: only the near side is visible: one eye, one ear, one arm. The arm stays straight out towards the camera, the hand exactly in front of the shoulder, never swung forward or backward, with the same number of fingers and the same material as in the references. Legs and feet exactly as in Image 3, boots and trousers drawn around them.\n\nStyle: the style of Images 1 and 2, plain light grey background, evenly lit, full body, no cast shadows. IMPORTANT: Image 3 is ONLY a flat grey silhouette that gives the pose, proportions and camera angle. Its grey colour and shape details are NOT part of the character. Every part of the character (head, face, fur, hat, clothes, hands, feet, boots) must be fully redesigned from images 1 and 2. No plain, bald, cream or grey base-body area may remain anywhere."
    ],
    "widgets_values_named": {
     "kind": "sheet prompt",
@@ -329,7 +329,7 @@
      "links": []
     }
    ],
-   "title": "INPUT \u00b7 Front concept (upload yours)",
+   "title": "INPUT · Front concept (upload yours)",
    "properties": {
     "cnr_id": "comfy-core",
     "ver": "0.46.0",
@@ -396,7 +396,7 @@
      "links": []
     }
    ],
-   "title": "INPUT \u00b7 Back concept (upload yours)",
+   "title": "INPUT · Back concept (upload yours)",
    "properties": {
     "cnr_id": "comfy-core",
     "ver": "0.46.0",
@@ -1218,7 +1218,7 @@
      "links": []
     }
    ],
-   "title": "OUTPUT \u00b7 <ID>_sheet.png",
+   "title": "OUTPUT · <ID>_sheet.png",
    "properties": {
     "cnr_id": "comfyui-workflow-encrypt",
     "ver": "1.0.0",
@@ -4256,7 +4256,7 @@
      "links": []
     }
    ],
-   "title": "OUTPUT \u00b7 <ID>_high.glb",
+   "title": "OUTPUT · <ID>_high.glb",
    "properties": {
     "cnr_id": "comfyui-workflow-encrypt",
     "ver": "1.0.0",
@@ -4654,7 +4654,7 @@
      "links": []
     }
    ],
-   "title": "OUTPUT \u00b7 <ID>_low.glb",
+   "title": "OUTPUT · <ID>_low.glb",
    "properties": {
     "cnr_id": "comfyui-workflow-encrypt",
     "ver": "1.0.0",
@@ -5791,7 +5791,7 @@
      ]
     }
    ],
-   "title": "Albedo views (12, 25 steps, 45\u00b0 pass 0.35)",
+   "title": "Albedo views (12, 25 steps, 45° pass 0.35)",
    "properties": {
     "aux_id": "Mstafa-awad/UltraTex-ComfyUI-nodes",
     "ver": "4dea3ff0c61e0ec0aa82808ffe2299f14089db92",
@@ -7245,7 +7245,7 @@
      "links": []
     }
    ],
-   "title": "OUTPUT \u00b7 <ID>_textured.glb",
+   "title": "OUTPUT · <ID>_textured.glb",
    "properties": {
     "cnr_id": "comfyui-workflow-encrypt",
     "ver": "1.0.0",
@@ -7366,7 +7366,7 @@
      ]
     }
    ],
-   "title": "Rig: base rig (fit) \u00b7 weights transfer or voxel",
+   "title": "Rig: base rig (fit) · weights transfer or voxel",
    "properties": {
     "cnr_id": "comfyui-workflow-encrypt",
     "ver": "1.0.0",
@@ -7449,7 +7449,7 @@
      "links": []
     }
    ],
-   "title": "OUTPUT \u00b7 <ID>_rigged.glb (for Unreal)",
+   "title": "OUTPUT · <ID>_rigged.glb (for Unreal)",
    "properties": {
     "cnr_id": "comfyui-workflow-encrypt",
     "ver": "1.0.0",
@@ -7586,7 +7586,7 @@
   {
    "id": 109,
    "type": "DEOSQuality",
-   "title": "INPUT \u00b7 Quality (Low / Medium / High)",
+   "title": "INPUT · Quality (Low / Medium / High)",
    "pos": [
     0,
     -220
@@ -7814,7 +7814,7 @@
      ]
     }
    ],
-   "title": "SWITCH \u00b7 Refine Hi3D (true = refine, false = skip)",
+   "title": "SWITCH · Refine Hi3D (true = refine, false = skip)",
    "properties": {
     "cnr_id": "comfy-core",
     "ver": "0.50.0",
@@ -9150,7 +9150,7 @@
  "groups": [
   {
    "id": 1,
-   "title": "1 \u00b7 Inputs",
+   "title": "1 · Inputs",
    "bounding": [
     -20,
     -60,
@@ -9162,7 +9162,7 @@
   },
   {
    "id": 2,
-   "title": "2 \u00b7 Model Sheet (MiniMax H3 Image, left view only)",
+   "title": "2 · Model Sheet (MiniMax H3 Image, left view only)",
    "bounding": [
     460,
     -60,
@@ -9174,7 +9174,7 @@
   },
   {
    "id": 3,
-   "title": "3 \u00b7 High poly: Hunyuan3D 2 (front, left, back) \u00b7 Clean 768 \u00b7 width 1 m",
+   "title": "3 · High poly: Hunyuan3D 2 (front, left, back) · Clean 768 · width 1 m",
    "bounding": [
     1280,
     -60,
@@ -9186,7 +9186,7 @@
   },
   {
    "id": 4,
-   "title": "4 \u00b7 Refine: Hi3D 1024 (front view) \u00b7 Clean 768",
+   "title": "4 · Refine: Hi3D 1024 (front view) · Clean 768",
    "bounding": [
     2480,
     -60,
@@ -9198,7 +9198,7 @@
   },
   {
    "id": 5,
-   "title": "5 \u00b7 Low poly: Sculta 30k + UV",
+   "title": "5 · Low poly: Sculta 30k + UV",
    "bounding": [
     4040,
     -60,
@@ -9210,7 +9210,7 @@
   },
   {
    "id": 6,
-   "title": "6 \u00b7 Texture: UltraTex 4096",
+   "title": "6 · Texture: UltraTex 4096",
    "bounding": [
     5160,
     -60,
@@ -9222,7 +9222,7 @@
   },
   {
    "id": 7,
-   "title": "7 \u00b7 Normal map + AO from the high poly",
+   "title": "7 · Normal map + AO from the high poly",
    "bounding": [
     6680,
     -60,
@@ -9234,7 +9234,7 @@
   },
   {
    "id": 8,
-   "title": "8 \u00b7 Rigging (base rig Gen3) \u2192 <ID>_rigged.glb",
+   "title": "8 · Rigging (base rig Gen3) → <ID>_rigged.glb",
    "bounding": [
     7440,
     -60,
