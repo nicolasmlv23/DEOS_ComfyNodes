@@ -85,6 +85,8 @@ def clean_answer(text: str, banned: list[str], limit: int = 1400) -> str:
     keep = [s for s in sents if s and not hits(s, banned)]
     t = " ".join(keep).strip()
     t = _strip_tail(t)
+    if t and not re.search(r"\bno tail\b", t, re.I):
+        t += " No tail."
     if len(t) > limit:
         cut = t[:limit]
         t = cut[: cut.rfind(".") + 1] if "." in cut else cut
