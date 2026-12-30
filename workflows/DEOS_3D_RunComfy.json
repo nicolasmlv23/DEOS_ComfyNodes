@@ -1,8 +1,8 @@
 {
  "id": "00000000-0000-4000-8000-000000000000",
  "revision": 0,
- "last_node_id": 108,
- "last_link_id": 162,
+ "last_node_id": 110,
+ "last_link_id": 181,
  "nodes": [
   {
    "id": 1,
@@ -111,14 +111,21 @@
      "type": "IMAGE",
      "links": [
       110,
-      112
+      112,
+      163,
+      166,
+      169,
+      170
      ]
     },
     {
      "localized_name": "back",
      "name": "back",
      "type": "IMAGE",
-     "links": []
+     "links": [
+      165,
+      168
+     ]
     },
     {
      "localized_name": "front_back",
@@ -195,14 +202,14 @@
      "links": []
     }
    ],
-   "title": "INPUT · 4-view sheet template (Gen3)",
+   "title": "INPUT · Left view base body (Gen3)",
    "properties": {
     "cnr_id": "comfy-core",
     "ver": "0.46.0",
     "Node name for S&R": "LoadImage"
    },
    "widgets_values": [
-    "DEOS_sheet_4views_gen3.png",
+    "DEOS_leftview_gen3.png",
     "image"
    ],
    "widgets_values_named": {
@@ -256,7 +263,7 @@
      ]
     }
    ],
-   "title": "INPUT · Model Sheet prompt",
+   "title": "INPUT · Left view prompt",
    "properties": {
     "cnr_id": "comfyui-workflow-encrypt",
     "ver": "1.0.0",
@@ -264,62 +271,11 @@
    },
    "widgets_values": [
     "sheet prompt",
-    "Image 1 is the character concept in two views side by side: its FRONT on the left half and its BACK on the right half (one character, not two). Take the design of the back and of every surface the front does not show from these two views (the side views follow from them; invent nothing they do not show), but never their pose: the pose, legs, feet and proportions always come from Image 2. Image 2 is a four-view character sheet of a neutral base body, in a 2x2 grid: FRONT view top-left, LEFT SIDE view top-right (profile facing the left of the image), BACK view bottom-left, RIGHT SIDE view bottom-right (profile facing the right of the image). Redraw the character of Image 1 on the base body of Image 2, in ALL FOUR views, with the same design, colors, materials and details in every view. Image 1 gives only the design (shapes, colours, materials, clothing, accessories), never the pose: the body, legs and feet are those of Image 2.\n\nKeep everything from Image 2 perfectly aligned: same grid, same positions, same scale, same canvas size, same pose, same arm and leg placement, same camera angles and framing. The head top, shoulders, waist and feet sit at the same heights in all four views. Clothing and accessories fit the body volume; hats and anything the character of Image 1 has on top of its head may extend above the head. Add no body part that Image 1 does not have.\n\nFront view: the face of Image 1. Side views: clean profiles, mirror images of each other in silhouette, each showing only its near side. Back view: no face visible, the back of the outfit; it is the character turned around, so hats, hoods, helmets, bandanas, hair pieces and other headwear show their back and sit in the same place on the head as in the front view, covering what is behind them (ears, hair) exactly as seen from behind; knots and loose ends that are at the back of the character are shown there. Nothing that is in front of the character in the front view (brims, visors, goggle lenses, emblems, scarves and neckerchief knots, buttons, buckles, badges) is drawn over the back of the head or body.\n\nDesign consistency: Reproduce exclusively the clothing, accessories, props and physical features explicitly visible or clearly established in Image 1. Image 1 is the sole authority for the character's design. Never invent, add, assume or introduce accessories, clothing, equipment or decorative elements that are not present in Image 1. This includes glasses, goggles, eyewear, jewelry, hats, straps, badges and other optional accessories. If an element is absent from Image 1, it must remain absent in all four views. Each view must faithfully represent the same original character, showing only the existing design elements from the appropriate angle.\n\nArms and hands: exactly as in Image 2 in every view: the same arm position, the same hand position, the same hand shape and the same hand orientation. Arms straight out to the sides in line with the shoulders; in both side views the near hand sits exactly in front of the shoulder at the same depth as the body's centre line, never swung forward or backward, and the two side views show it at the same place.\n\nHands: the hands belong to the character of Image 1 and are made of exactly the same material, colour and surface as its arms, continuing the arm without a change of material; never plain human skin unless the character is human. Gloves only if Image 1 has them. Three fingers pressed together side by side, each finger visible with soft creases, plus a separate thumb on the top edge pointing up; same size and shape as the hands of Image 2, no claws, no extra digits. Count them in every view: each visible hand has exactly three fingers and one thumb, also in the side views where the near hand points at the camera; never four or five fingers. Back view: the hands are seen from behind, so they show their back (the knuckle side), never the palm; the thumb stays on the top edge.\n\nLegs and feet: exactly as in Image 2 in every view: the same leg length, the same space between the legs, the same stance and the same foot positions and directions, whatever the legs of Image 1 do; boots and trousers are drawn around those legs.\n\nMaterials come only from Image 1, part by part: every part keeps the material, colors and pattern it has in Image 1, and a part Image 1 does not show (the back of the head, the back of the outfit) continues the material that part shows in Image 1. Never add a texture, pattern or material that Image 1 does not have. The base body of Image 2 gives only the shape, pose and proportions, never the surface.\n\nHair: keep exactly the hair of Image 1, never add a ponytail, braid or long hair. At the front and the sides of the head nothing ends below the chin in any view. Long hair, only if Image 1 has it, stays down the middle of the back, never over a shoulder, never in front of the body, never touching the arms.\n\nFur, skin and hair: an animal keeps soft, fluffy fur with fine visible strands on the face and the whole body, never smooth human-like skin; hair is soft hair with fine strands, never a sculpted plastic shape; the ears of an animal stay clearly visible in every view. Fabrics are smooth and plain: no repeating pattern, scales, waves or chevrons unless Image 1 shows them.\n\nStyle: the style of Image 1, plain light grey background, evenly lit, full body, no cast shadows.\n"
+    "Image 1 is the character concept in two views side by side: its FRONT on the left half and its BACK on the right half (one character, not two). Image 2 is the LEFT SIDE view of a neutral base body: a strict profile facing the left of the image. Draw the character of Image 1 on the base body of Image 2, as ONE single image of ONE character, in exactly that left side profile. No other views, no grid, no front or back view.\n\nImage 2 gives only the pose, proportions, camera angle and framing: keep the same canvas size, the same position and scale, and the head top, shoulders, waist and feet at the same heights. Image 1 is the sole authority for the design: shapes, colours, materials, clothing, accessories and hair, with the depth of each part inferred from its front and back views. Never add, invent or remove anything. Headwear, braids, coat tails and pouches sit where the front and back views place them.\n\nProfile: only the near side is visible: one eye, one ear, one arm. The arm stays straight out towards the camera, the hand exactly in front of the shoulder, never swung forward or backward, with the same number of fingers and the same material as in Image 1. Legs and feet exactly as in Image 2, boots and trousers drawn around them.\n\nStyle: the style of Image 1, plain light grey background, evenly lit, full body, no cast shadows."
    ],
    "widgets_values_named": {
     "kind": "sheet prompt",
     "text": "Image 1 is the character concept in two views side by side: its FRONT on the left half and its BACK on the right half (one character, not two). Take the design of the back and of every surface the front does not show from these two views (the side views follow from them; invent nothing they do not show), but never their pose: the pose, legs, feet and proportions always come from Image 2. Image 2 is a four-view character sheet of a neutral base body, in a 2x2 grid: FRONT view top-left, LEFT SIDE view top-right (profile facing the left of the image), BACK view bottom-left, RIGHT SIDE view bottom-right (profile facing the right of the image). Redraw the character of Image 1 on the base body of Image 2, in ALL FOUR views, with the same design, colors, materials and details in every view. Image 1 gives only the design (shapes, colours, materials, clothing, accessories), never the pose: the body, legs and feet are those of Image 2.\n\nKeep everything from Image 2 perfectly aligned: same grid, same positions, same scale, same canvas size, same pose, same arm and leg placement, same camera angles and framing. The head top, shoulders, waist and feet sit at the same heights in all four views. Clothing and accessories fit the body volume; hats and anything the character of Image 1 has on top of its head may extend above the head. Add no body part that Image 1 does not have.\n\nFront view: the face of Image 1. Side views: clean profiles, mirror images of each other in silhouette, each showing only its near side. Back view: no face visible, the back of the outfit; it is the character turned around, so hats, hoods, helmets, bandanas, hair pieces and other headwear show their back and sit in the same place on the head as in the front view, covering what is behind them (ears, hair) exactly as seen from behind; knots and loose ends that are at the back of the character are shown there. Nothing that is in front of the character in the front view (brims, visors, goggle lenses, emblems, scarves and neckerchief knots, buttons, buckles, badges) is drawn over the back of the head or body.\n\nDesign consistency: Reproduce exclusively the clothing, accessories, props and physical features explicitly visible or clearly established in Image 1. Image 1 is the sole authority for the character's design. Never invent, add, assume or introduce accessories, clothing, equipment or decorative elements that are not present in Image 1. This includes glasses, goggles, eyewear, jewelry, hats, straps, badges and other optional accessories. If an element is absent from Image 1, it must remain absent in all four views. Each view must faithfully represent the same original character, showing only the existing design elements from the appropriate angle.\n\nArms and hands: exactly as in Image 2 in every view: the same arm position, the same hand position, the same hand shape and the same hand orientation. Arms straight out to the sides in line with the shoulders; in both side views the near hand sits exactly in front of the shoulder at the same depth as the body's centre line, never swung forward or backward, and the two side views show it at the same place.\n\nHands: the hands belong to the character of Image 1 and are made of exactly the same material, colour and surface as its arms, continuing the arm without a change of material; never plain human skin unless the character is human. Gloves only if Image 1 has them. Three fingers pressed together side by side, each finger visible with soft creases, plus a separate thumb on the top edge pointing up; same size and shape as the hands of Image 2, no claws, no extra digits. Count them in every view: each visible hand has exactly three fingers and one thumb, also in the side views where the near hand points at the camera; never four or five fingers. Back view: the hands are seen from behind, so they show their back (the knuckle side), never the palm; the thumb stays on the top edge.\n\nLegs and feet: exactly as in Image 2 in every view: the same leg length, the same space between the legs, the same stance and the same foot positions and directions, whatever the legs of Image 1 do; boots and trousers are drawn around those legs.\n\nMaterials come only from Image 1, part by part: every part keeps the material, colors and pattern it has in Image 1, and a part Image 1 does not show (the back of the head, the back of the outfit) continues the material that part shows in Image 1. Never add a texture, pattern or material that Image 1 does not have. The base body of Image 2 gives only the shape, pose and proportions, never the surface.\n\nStyle: the style of Image 1, plain light grey background, evenly lit, full body, no cast shadows.\n"
-   },
-   "color": "#2a4a6b",
-   "bgcolor": "#1f2f40"
-  },
-  {
-   "id": 5,
-   "type": "DEOSBlender",
-   "pos": [
-    -0.2749532493941669,
-    1110
-   ],
-   "size": [
-    460.2828125,
-    60
-   ],
-   "flags": {},
-   "order": 3,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "blender",
-     "name": "blender",
-     "type": "STRING",
-     "widget": {
-      "name": "blender"
-     },
-     "link": null
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "blender_path",
-     "name": "blender_path",
-     "type": "STRING",
-     "links": [
-      96,
-      98
-     ]
-    }
-   ],
-   "title": "INPUT · Blender for LODTailor (auto: downloaded once)",
-   "properties": {
-    "cnr_id": "comfyui-workflow-encrypt",
-    "ver": "1.0.0",
-    "Node name for S&R": "DEOSBlender"
-   },
-   "widgets_values": [
-    "auto"
-   ],
-   "widgets_values_named": {
-    "blender": "D:\\Games\\SteamLib\\steamapps\\common\\Blender\\blender.exe"
    },
    "color": "#2a4a6b",
    "bgcolor": "#1f2f40"
@@ -780,7 +736,7 @@
      ]
     }
    ],
-   "title": "Template at 2 MP (sets the size)",
+   "title": "Left view template at 1 MP (sets the size)",
    "properties": {
     "cnr_id": "comfy-core",
     "ver": "0.46.0",
@@ -788,7 +744,7 @@
    },
    "widgets_values": [
     "lanczos",
-    2,
+    1,
     32
    ],
    "widgets_values_named": {
@@ -970,7 +926,7 @@
      ]
     }
    ],
-   "title": "Model Sheet: Image 1 concept, Image 2 template",
+   "title": "Left view: Image 1 concept (front|back), Image 2 base body",
    "properties": {
     "cnr_id": "comfy-core",
     "ver": "0.46.0",
@@ -1195,7 +1151,8 @@
      "type": "IMAGE",
      "links": [
       21,
-      23
+      164,
+      167
      ]
     }
    ],
@@ -1279,74 +1236,6 @@
    "bgcolor": "#40301a"
   },
   {
-   "id": 21,
-   "type": "DEOSSplitGrid",
-   "pos": [
-    840,
-    1260
-   ],
-   "size": [
-    300,
-    120
-   ],
-   "flags": {},
-   "order": 32,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "image",
-     "name": "image",
-     "type": "IMAGE",
-     "link": 23
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "front",
-     "name": "front",
-     "type": "IMAGE",
-     "links": [
-      27,
-      30,
-      57,
-      58
-     ]
-    },
-    {
-     "localized_name": "left",
-     "name": "left",
-     "type": "IMAGE",
-     "links": [
-      28,
-      32
-     ]
-    },
-    {
-     "localized_name": "back",
-     "name": "back",
-     "type": "IMAGE",
-     "links": [
-      29,
-      34
-     ]
-    },
-    {
-     "localized_name": "right",
-     "name": "right",
-     "type": "IMAGE",
-     "links": []
-    }
-   ],
-   "title": "Views: front, left, back, right",
-   "properties": {
-    "cnr_id": "comfyui-workflow-encrypt",
-    "ver": "1.0.0",
-    "Node name for S&R": "DEOSSplitGrid"
-   },
-   "color": "#254f27",
-   "bgcolor": "#1c301d"
-  },
-  {
    "id": 22,
    "type": "LoadBackgroundRemovalModel",
    "pos": [
@@ -1425,7 +1314,7 @@
      "localized_name": "image",
      "name": "image",
      "type": "IMAGE",
-     "link": 27
+     "link": 163
     }
    ],
    "outputs": [
@@ -1472,7 +1361,7 @@
      "localized_name": "image",
      "name": "image",
      "type": "IMAGE",
-     "link": 28
+     "link": 164
     }
    ],
    "outputs": [
@@ -1519,7 +1408,7 @@
      "localized_name": "image",
      "name": "image",
      "type": "IMAGE",
-     "link": 29
+     "link": 165
     }
    ],
    "outputs": [
@@ -1560,7 +1449,7 @@
      "localized_name": "front",
      "name": "front",
      "type": "IMAGE",
-     "link": 30
+     "link": 166
     },
     {
      "localized_name": "front_mask",
@@ -1572,7 +1461,7 @@
      "localized_name": "left",
      "name": "left",
      "type": "IMAGE",
-     "link": 32
+     "link": 167
     },
     {
      "localized_name": "left_mask",
@@ -1584,7 +1473,7 @@
      "localized_name": "back",
      "name": "back",
      "type": "IMAGE",
-     "link": 34
+     "link": 168
     },
     {
      "localized_name": "back_mask",
@@ -2070,7 +1959,7 @@
      "widget": {
       "name": "resolution"
      },
-     "link": null
+     "link": 172
     },
     {
      "localized_name": "batch_size",
@@ -2163,7 +2052,7 @@
      "widget": {
       "name": "steps"
      },
-     "link": null
+     "link": 171
     },
     {
      "localized_name": "cfg",
@@ -2212,7 +2101,7 @@
      ]
     }
    ],
-   "title": "KSampler (Quality High: 50 steps)",
+   "title": "KSampler (steps from Quality)",
    "properties": {
     "cnr_id": "comfy-core",
     "ver": "0.46.0",
@@ -2282,7 +2171,7 @@
      "widget": {
       "name": "octree_resolution"
      },
-     "link": null
+     "link": 173
     }
    ],
    "outputs": [
@@ -2295,7 +2184,7 @@
      ]
     }
    ],
-   "title": "Decode (octree 384)",
+   "title": "Decode (octree from Quality)",
    "properties": {
     "cnr_id": "comfy-core",
     "ver": "0.46.0",
@@ -2512,7 +2401,7 @@
      "widget": {
       "name": "resolution"
      },
-     "link": null
+     "link": 174
     },
     {
      "localized_name": "close_holes",
@@ -2811,7 +2700,7 @@
      "localized_name": "image",
      "name": "image",
      "type": "IMAGE",
-     "link": 57
+     "link": 169
     }
    ],
    "outputs": [
@@ -2852,7 +2741,7 @@
      "localized_name": "images",
      "name": "images",
      "type": "IMAGE",
-     "link": 58
+     "link": 170
     },
     {
      "localized_name": "masks",
@@ -3200,7 +3089,7 @@
      "widget": {
       "name": "resolution"
      },
-     "link": null
+     "link": 176
     },
     {
      "localized_name": "sign_mode",
@@ -3461,7 +3350,7 @@
      "widget": {
       "name": "resolution"
      },
-     "link": null
+     "link": 177
     },
     {
      "localized_name": "sign_mode",
@@ -4152,7 +4041,7 @@
      "widget": {
       "name": "resolution"
      },
-     "link": null
+     "link": 175
     },
     {
      "localized_name": "close_holes",
@@ -4583,7 +4472,7 @@
      "widget": {
       "name": "resolution"
      },
-     "link": null
+     "link": 178
     },
     {
      "localized_name": "sign_mode",
@@ -4673,7 +4562,7 @@
      "name": "mesh",
      "type": "MESH",
      "links": [
-      95
+      179
      ]
     }
    ],
@@ -4711,728 +4600,6 @@
    "bgcolor": "#263540"
   },
   {
-   "id": 65,
-   "type": "LODTailorTheMeshTrimmer",
-   "pos": [
-    4420,
-    0
-   ],
-   "size": [
-    340,
-    420
-   ],
-   "flags": {},
-   "order": 72,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "mesh",
-     "name": "mesh",
-     "type": "MESH",
-     "link": 95
-    },
-    {
-     "localized_name": "blender_path",
-     "name": "blender_path",
-     "type": "STRING",
-     "widget": {
-      "name": "blender_path"
-     },
-     "link": 96
-    },
-    {
-     "localized_name": "target_tris",
-     "name": "target_tris",
-     "type": "INT",
-     "widget": {
-      "name": "target_tris"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "passes",
-     "name": "passes",
-     "type": "INT",
-     "widget": {
-      "name": "passes"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "tolerance",
-     "name": "tolerance",
-     "type": "FLOAT",
-     "widget": {
-      "name": "tolerance"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "intermediate_ratio",
-     "name": "intermediate_ratio",
-     "type": "FLOAT",
-     "widget": {
-      "name": "intermediate_ratio"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "last_ratio",
-     "name": "last_ratio",
-     "type": "FLOAT",
-     "widget": {
-      "name": "last_ratio"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "final_ratio",
-     "name": "final_ratio",
-     "type": "FLOAT",
-     "widget": {
-      "name": "final_ratio"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "triangulate",
-     "name": "triangulate",
-     "type": "BOOLEAN",
-     "widget": {
-      "name": "triangulate"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "symmetry",
-     "name": "symmetry",
-     "type": "BOOLEAN",
-     "widget": {
-      "name": "symmetry"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "voxel_rebuild",
-     "name": "voxel_rebuild",
-     "type": "BOOLEAN",
-     "widget": {
-      "name": "voxel_rebuild"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "relative_voxel_size",
-     "name": "relative_voxel_size",
-     "type": "FLOAT",
-     "widget": {
-      "name": "relative_voxel_size"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "minimum_voxel_size",
-     "name": "minimum_voxel_size",
-     "type": "FLOAT",
-     "widget": {
-      "name": "minimum_voxel_size"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "seal_distance",
-     "name": "seal_distance",
-     "type": "FLOAT",
-     "widget": {
-      "name": "seal_distance"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "seal_max_steps",
-     "name": "seal_max_steps",
-     "type": "INT",
-     "widget": {
-      "name": "seal_max_steps"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "seal_keep_trying",
-     "name": "seal_keep_trying",
-     "type": "BOOLEAN",
-     "widget": {
-      "name": "seal_keep_trying"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "timeout_seconds",
-     "name": "timeout_seconds",
-     "type": "INT",
-     "widget": {
-      "name": "timeout_seconds"
-     },
-     "link": null
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "mesh",
-     "name": "mesh",
-     "type": "MESH",
-     "links": [
-      97
-     ]
-    }
-   ],
-   "title": "LODTailor (lighter)",
-   "properties": {
-    "aux_id": "Mstafa-awad/LODTailor-The-Mesh-Trimmer-ComfyuiNode",
-    "ver": "3d25b7d4aa382fa5dac210eb5d8d0eadc4a4f183",
-    "Node name for S&R": "LODTailorTheMeshTrimmer"
-   },
-   "widgets_values": [
-    "blender",
-    6000000,
-    100,
-    1.05,
-    0.5,
-    0.25,
-    0.2,
-    true,
-    false,
-    true,
-    0.001,
-    1e-06,
-    0.0001,
-    100,
-    true,
-    1800
-   ],
-   "widgets_values_named": {
-    "blender_path": "blender",
-    "target_tris": 6000000,
-    "passes": 100,
-    "tolerance": 1.05,
-    "intermediate_ratio": 0.5,
-    "last_ratio": 0.25,
-    "final_ratio": 0.2,
-    "triangulate": true,
-    "symmetry": false,
-    "voxel_rebuild": true,
-    "relative_voxel_size": 0.001,
-    "minimum_voxel_size": 1e-06,
-    "seal_distance": 0.0001,
-    "seal_max_steps": 100,
-    "seal_keep_trying": true,
-    "timeout_seconds": 1800
-   },
-   "color": "#3d5a6b",
-   "bgcolor": "#263540"
-  },
-  {
-   "id": 66,
-   "type": "LODTailorTheMeshTrimmer",
-   "pos": [
-    4420,
-    460
-   ],
-   "size": [
-    340,
-    420
-   ],
-   "flags": {},
-   "order": 73,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "mesh",
-     "name": "mesh",
-     "type": "MESH",
-     "link": 97
-    },
-    {
-     "localized_name": "blender_path",
-     "name": "blender_path",
-     "type": "STRING",
-     "widget": {
-      "name": "blender_path"
-     },
-     "link": 98
-    },
-    {
-     "localized_name": "target_tris",
-     "name": "target_tris",
-     "type": "INT",
-     "widget": {
-      "name": "target_tris"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "passes",
-     "name": "passes",
-     "type": "INT",
-     "widget": {
-      "name": "passes"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "tolerance",
-     "name": "tolerance",
-     "type": "FLOAT",
-     "widget": {
-      "name": "tolerance"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "intermediate_ratio",
-     "name": "intermediate_ratio",
-     "type": "FLOAT",
-     "widget": {
-      "name": "intermediate_ratio"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "last_ratio",
-     "name": "last_ratio",
-     "type": "FLOAT",
-     "widget": {
-      "name": "last_ratio"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "final_ratio",
-     "name": "final_ratio",
-     "type": "FLOAT",
-     "widget": {
-      "name": "final_ratio"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "triangulate",
-     "name": "triangulate",
-     "type": "BOOLEAN",
-     "widget": {
-      "name": "triangulate"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "symmetry",
-     "name": "symmetry",
-     "type": "BOOLEAN",
-     "widget": {
-      "name": "symmetry"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "voxel_rebuild",
-     "name": "voxel_rebuild",
-     "type": "BOOLEAN",
-     "widget": {
-      "name": "voxel_rebuild"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "relative_voxel_size",
-     "name": "relative_voxel_size",
-     "type": "FLOAT",
-     "widget": {
-      "name": "relative_voxel_size"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "minimum_voxel_size",
-     "name": "minimum_voxel_size",
-     "type": "FLOAT",
-     "widget": {
-      "name": "minimum_voxel_size"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "seal_distance",
-     "name": "seal_distance",
-     "type": "FLOAT",
-     "widget": {
-      "name": "seal_distance"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "seal_max_steps",
-     "name": "seal_max_steps",
-     "type": "INT",
-     "widget": {
-      "name": "seal_max_steps"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "seal_keep_trying",
-     "name": "seal_keep_trying",
-     "type": "BOOLEAN",
-     "widget": {
-      "name": "seal_keep_trying"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "timeout_seconds",
-     "name": "timeout_seconds",
-     "type": "INT",
-     "widget": {
-      "name": "timeout_seconds"
-     },
-     "link": null
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "mesh",
-     "name": "mesh",
-     "type": "MESH",
-     "links": [
-      99
-     ]
-    }
-   ],
-   "title": "LODTailor · 30,000 tris",
-   "properties": {
-    "aux_id": "Mstafa-awad/LODTailor-The-Mesh-Trimmer-ComfyuiNode",
-    "ver": "3d25b7d4aa382fa5dac210eb5d8d0eadc4a4f183",
-    "Node name for S&R": "LODTailorTheMeshTrimmer"
-   },
-   "widgets_values": [
-    "blender",
-    30000,
-    3,
-    1.05,
-    0.5,
-    0.25,
-    0.2,
-    true,
-    false,
-    true,
-    0.0015,
-    1e-06,
-    0.0001,
-    100,
-    true,
-    1800
-   ],
-   "widgets_values_named": {
-    "blender_path": "blender",
-    "target_tris": 30000,
-    "passes": 3,
-    "tolerance": 1.05,
-    "intermediate_ratio": 0.5,
-    "last_ratio": 0.25,
-    "final_ratio": 0.2,
-    "triangulate": true,
-    "symmetry": false,
-    "voxel_rebuild": true,
-    "relative_voxel_size": 0.0015,
-    "minimum_voxel_size": 1e-06,
-    "seal_distance": 0.0001,
-    "seal_max_steps": 100,
-    "seal_keep_trying": true,
-    "timeout_seconds": 1800
-   },
-   "color": "#3d5a6b",
-   "bgcolor": "#263540"
-  },
-  {
-   "id": 67,
-   "type": "UnwrapMesh",
-   "pos": [
-    4780,
-    0
-   ],
-   "size": [
-    320,
-    150
-   ],
-   "flags": {},
-   "order": 74,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "mesh",
-     "name": "mesh",
-     "type": "MESH",
-     "link": 99
-    },
-    {
-     "localized_name": "segmenter",
-     "name": "segmenter",
-     "type": "COMBO",
-     "widget": {
-      "name": "segmenter"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "resolution",
-     "name": "resolution",
-     "type": "INT",
-     "widget": {
-      "name": "resolution"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "padding",
-     "name": "padding",
-     "type": "INT",
-     "widget": {
-      "name": "padding"
-     },
-     "link": null
-    },
-    {
-     "localized_name": "weld_distance",
-     "name": "weld_distance",
-     "type": "FLOAT",
-     "widget": {
-      "name": "weld_distance"
-     },
-     "link": null
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "mesh",
-     "name": "mesh",
-     "type": "MESH",
-     "links": [
-      100
-     ]
-    }
-   ],
-   "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.46.0",
-    "Node name for S&R": "UnwrapMesh"
-   },
-   "widgets_values": [
-    "pec",
-    1536,
-    2,
-    0.0002
-   ],
-   "widgets_values_named": {
-    "segmenter": "pec",
-    "resolution": 1536,
-    "padding": 2,
-    "weld_distance": 0.0002
-   },
-   "color": "#3d5a6b",
-   "bgcolor": "#263540"
-  },
-  {
-   "id": 68,
-   "type": "MeshSmoothNormals",
-   "pos": [
-    4780,
-    190
-   ],
-   "size": [
-    320,
-    120
-   ],
-   "flags": {},
-   "order": 75,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "mesh",
-     "name": "mesh",
-     "type": "MESH",
-     "link": 100
-    },
-    {
-     "localized_name": "crease_angle",
-     "name": "crease_angle",
-     "type": "FLOAT",
-     "widget": {
-      "name": "crease_angle"
-     },
-     "link": null
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "mesh",
-     "name": "mesh",
-     "type": "MESH",
-     "links": [
-      101
-     ]
-    }
-   ],
-   "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.46.0",
-    "Node name for S&R": "MeshSmoothNormals"
-   },
-   "widgets_values": [
-    180
-   ],
-   "widgets_values_named": {
-    "crease_angle": 180
-   },
-   "color": "#3d5a6b",
-   "bgcolor": "#263540"
-  },
-  {
-   "id": 69,
-   "type": "MeshToFile3D",
-   "pos": [
-    4780,
-    300
-   ],
-   "size": [
-    320,
-    120
-   ],
-   "flags": {},
-   "order": 76,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "mesh",
-     "name": "mesh",
-     "type": "MESH",
-     "link": 101
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "model_3d",
-     "name": "model_3d",
-     "type": "FILE_3D_GLB",
-     "links": [
-      102
-     ]
-    }
-   ],
-   "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.46.0",
-    "Node name for S&R": "MeshToFile3D"
-   },
-   "color": "#3d5a6b",
-   "bgcolor": "#263540"
-  },
-  {
-   "id": 70,
-   "type": "DEOSBlenderClean",
-   "pos": [
-    4780,
-    390
-   ],
-   "size": [
-    340,
-    100
-   ],
-   "flags": {},
-   "order": 77,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "model_3d",
-     "name": "model_3d",
-     "type": "FILE_3D_GLB,FILE_3D",
-     "link": 102
-    },
-    {
-     "localized_name": "uv_margin",
-     "name": "uv_margin",
-     "type": "INT",
-     "widget": {
-      "name": "uv_margin"
-     },
-     "link": null
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "model_3d",
-     "name": "model_3d",
-     "type": "FILE_3D",
-     "links": [
-      103
-     ]
-    }
-   ],
-   "title": "Close + Smart UV (margin 4 px, bpy)",
-   "properties": {
-    "cnr_id": "comfyui-workflow-encrypt",
-    "ver": "1.0.0",
-    "Node name for S&R": "DEOSBlenderClean"
-   },
-   "widgets_values": [
-    4
-   ],
-   "widgets_values_named": {
-    "uv_margin": 4
-   },
-   "color": "#3d5a6b",
-   "bgcolor": "#263540"
-  },
-  {
-   "id": 71,
-   "type": "DEOSWeldGLB",
-   "pos": [
-    4780,
-    530
-   ],
-   "size": [
-    320,
-    60
-   ],
-   "flags": {},
-   "order": 78,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "model_3d",
-     "name": "model_3d",
-     "type": "FILE_3D_GLB,FILE_3D",
-     "link": 103
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "model_3d",
-     "name": "model_3d",
-     "type": "FILE_3D",
-     "links": [
-      104,
-      106
-     ]
-    }
-   ],
-   "properties": {
-    "cnr_id": "comfyui-workflow-encrypt",
-    "ver": "1.0.0",
-    "Node name for S&R": "DEOSWeldGLB"
-   },
-   "color": "#3d5a6b",
-   "bgcolor": "#263540"
-  },
-  {
    "id": 72,
    "type": "DEOSSaveFile3D",
    "pos": [
@@ -5451,7 +4618,7 @@
      "localized_name": "model_3d",
      "name": "model_3d",
      "type": "FILE_3D_GLB,FILE_3D",
-     "link": 104
+     "link": 180
     },
     {
      "localized_name": "character_id",
@@ -5523,7 +4690,7 @@
      "name": "input_1",
      "shape": 7,
      "type": "*",
-     "link": 106
+     "link": 181
     },
     {
      "localized_name": "input_2",
@@ -8206,7 +7373,7 @@
    },
    "widgets_values": [
     "DEOS_BaseRig_Gen3.blend",
-    "transfer",
+    "voxel",
     "width",
     false,
     true,
@@ -8414,6 +7581,110 @@
    },
    "color": "#6b4a1f",
    "bgcolor": "#40301a"
+  },
+  {
+   "id": 109,
+   "type": "DEOSQuality",
+   "title": "INPUT · Quality (Low / Medium / High)",
+   "pos": [
+    0,
+    -220
+   ],
+   "size": [
+    320,
+    140
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "steps",
+     "type": "INT",
+     "links": [
+      171
+     ]
+    },
+    {
+     "name": "latent",
+     "type": "INT",
+     "links": [
+      172
+     ]
+    },
+    {
+     "name": "octree",
+     "type": "INT",
+     "links": [
+      173
+     ]
+    },
+    {
+     "name": "clean",
+     "type": "COMBO",
+     "links": [
+      174,
+      175
+     ]
+    },
+    {
+     "name": "remesh",
+     "type": "INT",
+     "links": [
+      176,
+      177,
+      178
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "DEOSQuality"
+   },
+   "widgets_values": [
+    "High"
+   ]
+  },
+  {
+   "id": 110,
+   "type": "DEOSLowPoly",
+   "title": "Low poly 30k + weld + UV (Sculta)",
+   "pos": [
+    4420,
+    0
+   ],
+   "size": [
+    320,
+    140
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "mesh",
+     "type": "MESH",
+     "link": 179
+    }
+   ],
+   "outputs": [
+    {
+     "name": "model_3d",
+     "type": "FILE_3D",
+     "links": [
+      180,
+      181
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "DEOSLowPoly"
+   },
+   "widgets_values": [
+    "hybrid",
+    30000,
+    4
+   ]
   }
  ],
  "links": [
@@ -8538,14 +7809,6 @@
    "STRING"
   ],
   [
-   23,
-   19,
-   0,
-   21,
-   0,
-   "IMAGE"
-  ],
-  [
    24,
    22,
    0,
@@ -8568,38 +7831,6 @@
    25,
    0,
    "BACKGROUND_REMOVAL"
-  ],
-  [
-   27,
-   21,
-   0,
-   23,
-   1,
-   "IMAGE"
-  ],
-  [
-   28,
-   21,
-   1,
-   24,
-   1,
-   "IMAGE"
-  ],
-  [
-   29,
-   21,
-   2,
-   25,
-   1,
-   "IMAGE"
-  ],
-  [
-   30,
-   21,
-   0,
-   26,
-   0,
-   "IMAGE"
   ],
   [
    31,
@@ -8610,28 +7841,12 @@
    "MASK"
   ],
   [
-   32,
-   21,
-   1,
-   26,
-   2,
-   "IMAGE"
-  ],
-  [
    33,
    24,
    0,
    26,
    3,
    "MASK"
-  ],
-  [
-   34,
-   21,
-   2,
-   26,
-   4,
-   "IMAGE"
   ],
   [
    35,
@@ -8808,22 +8023,6 @@
    43,
    0,
    "BACKGROUND_REMOVAL"
-  ],
-  [
-   57,
-   21,
-   0,
-   43,
-   1,
-   "IMAGE"
-  ],
-  [
-   58,
-   21,
-   0,
-   44,
-   0,
-   "IMAGE"
   ],
   [
    59,
@@ -9074,100 +8273,12 @@
    "MESH"
   ],
   [
-   95,
-   64,
-   0,
-   65,
-   0,
-   "MESH"
-  ],
-  [
-   96,
-   5,
-   0,
-   65,
-   1,
-   "STRING"
-  ],
-  [
-   97,
-   65,
-   0,
-   66,
-   0,
-   "MESH"
-  ],
-  [
-   98,
-   5,
-   0,
-   66,
-   1,
-   "STRING"
-  ],
-  [
-   99,
-   66,
-   0,
-   67,
-   0,
-   "MESH"
-  ],
-  [
-   100,
-   67,
-   0,
-   68,
-   0,
-   "MESH"
-  ],
-  [
-   101,
-   68,
-   0,
-   69,
-   0,
-   "MESH"
-  ],
-  [
-   102,
-   69,
-   0,
-   70,
-   0,
-   "FILE_3D_GLB"
-  ],
-  [
-   103,
-   70,
-   0,
-   71,
-   0,
-   "FILE_3D"
-  ],
-  [
-   104,
-   71,
-   0,
-   72,
-   0,
-   "FILE_3D"
-  ],
-  [
    105,
    1,
    0,
    72,
    1,
    "STRING"
-  ],
-  [
-   106,
-   71,
-   0,
-   73,
-   0,
-   "FILE_3D"
   ],
   [
    107,
@@ -9712,6 +8823,158 @@
    16,
    10,
    "INT"
+  ],
+  [
+   163,
+   2,
+   0,
+   23,
+   1,
+   "IMAGE"
+  ],
+  [
+   164,
+   19,
+   0,
+   24,
+   1,
+   "IMAGE"
+  ],
+  [
+   165,
+   2,
+   1,
+   25,
+   1,
+   "IMAGE"
+  ],
+  [
+   166,
+   2,
+   0,
+   26,
+   0,
+   "IMAGE"
+  ],
+  [
+   167,
+   19,
+   0,
+   26,
+   2,
+   "IMAGE"
+  ],
+  [
+   168,
+   2,
+   1,
+   26,
+   4,
+   "IMAGE"
+  ],
+  [
+   169,
+   2,
+   0,
+   43,
+   1,
+   "IMAGE"
+  ],
+  [
+   170,
+   2,
+   0,
+   44,
+   0,
+   "IMAGE"
+  ],
+  [
+   171,
+   109,
+   0,
+   34,
+   5,
+   "INT"
+  ],
+  [
+   172,
+   109,
+   1,
+   33,
+   0,
+   "INT"
+  ],
+  [
+   173,
+   109,
+   2,
+   35,
+   3,
+   "INT"
+  ],
+  [
+   174,
+   109,
+   3,
+   38,
+   1,
+   "COMBO"
+  ],
+  [
+   175,
+   109,
+   3,
+   58,
+   1,
+   "COMBO"
+  ],
+  [
+   176,
+   109,
+   4,
+   48,
+   1,
+   "INT"
+  ],
+  [
+   177,
+   109,
+   4,
+   50,
+   1,
+   "INT"
+  ],
+  [
+   178,
+   109,
+   4,
+   64,
+   1,
+   "INT"
+  ],
+  [
+   179,
+   64,
+   0,
+   110,
+   0,
+   "MESH"
+  ],
+  [
+   180,
+   110,
+   0,
+   72,
+   0,
+   "FILE_3D"
+  ],
+  [
+   181,
+   110,
+   0,
+   73,
+   0,
+   "*"
   ]
  ],
  "groups": [
@@ -9729,7 +8992,7 @@
   },
   {
    "id": 2,
-   "title": "2 · Model Sheet (MiniMax H3 Image, 4 views)",
+   "title": "2 · Model Sheet (MiniMax H3 Image, left view only)",
    "bounding": [
     460,
     -60,
@@ -9765,7 +9028,7 @@
   },
   {
    "id": 5,
-   "title": "5 · Low poly: LODTailor 30k · Blender clean",
+   "title": "5 · Low poly: Sculta 30k + UV",
    "bounding": [
     4040,
     -60,
