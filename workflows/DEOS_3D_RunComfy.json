@@ -3278,7 +3278,7 @@
    ],
    "flags": {},
    "order": 69,
-   "mode": 0,
+   "mode": 2,
    "inputs": [
     {
      "localized_name": "model_3d",
@@ -3676,7 +3676,7 @@
    ],
    "flags": {},
    "order": 79,
-   "mode": 0,
+   "mode": 2,
    "inputs": [
     {
      "localized_name": "model_3d",
@@ -6267,7 +6267,7 @@
    ],
    "flags": {},
    "order": 100,
-   "mode": 0,
+   "mode": 2,
    "inputs": [
     {
      "localized_name": "model_3d",
@@ -6542,7 +6542,7 @@
    ],
    "flags": {},
    "order": 41,
-   "mode": 0,
+   "mode": 2,
    "inputs": [
     {
      "localized_name": "images",
@@ -6581,7 +6581,7 @@
    ],
    "flags": {},
    "order": 43,
-   "mode": 0,
+   "mode": 2,
    "inputs": [
     {
      "localized_name": "images",
@@ -6620,7 +6620,7 @@
    ],
    "flags": {},
    "order": 45,
-   "mode": 0,
+   "mode": 2,
    "inputs": [
     {
      "localized_name": "images",
